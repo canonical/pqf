@@ -171,7 +171,32 @@ def build_graph(
         for cr in d.get("context_refs", []):
             root_node.context_refs.append(ContextRef(label=cr["label"], repo=cr.get("repo")))
 
-    return ProductGraph(nodes=nodes)
+    graph = ProductGraph(nodes=nodes)
+    product_order(graph)
+    return graph
+
+
+def product_order(graph: ProductGraph) -> list[str]:
+    """Return each product after its components, rejecting composition cycles."""
+    ordered: list[str] = []
+    visited: set[str] = set()
+    visiting: set[str] = set()
+
+    def visit(product_id: str) -> None:
+        if product_id in visiting:
+            raise ValueError(f"Product composition cycle involving {product_id!r}.")
+        if product_id in visited:
+            return
+        visiting.add(product_id)
+        for edge in graph.nodes[product_id].composed_of:
+            visit(edge.product_id)
+        visiting.remove(product_id)
+        visited.add(product_id)
+        ordered.append(product_id)
+
+    for product_id in graph.nodes:
+        visit(product_id)
+    return ordered
 
 
 def resolve_leaf_units(graph: ProductGraph) -> list[EvaluationUnit]:
@@ -207,27 +232,19 @@ def resolve_leaf_units_for(graph: ProductGraph, root_product_id: str) -> list[Ev
     if root is None:
         raise ValueError(f"Product {root_product_id!r} not found in graph.")
 
-    if root.product_type in (ProductType.CHARM, ProductType.SNAP) and not root.composed_of:
-        return [
-            EvaluationUnit(
-                product_id=root.id,
-                product_type=root.product_type,
-                repo=root.source_repo or "",
-                subpath=root.source_subpath,
-                allure_report_url=root.allure_report_url,
-                documentation_url=root.documentation_url,
-                target_medal=root.target_medal,
-                documentation_exemption=root.documentation_exemption,
-                documentation_repo=root.documentation_repo,
-                documentation_path=root.documentation_path,
-                has_user_facing_documentation=root.has_user_facing_documentation,
-            )
-        ]
+    descendants: set[str] = set()
 
-    leaf_ids = {edge.product_id for edge in root.composed_of}
+    def collect(product_id: str) -> None:
+        if product_id in descendants:
+            return
+        descendants.add(product_id)
+        for edge in graph.nodes[product_id].composed_of:
+            collect(edge.product_id)
+
+    collect(root_product_id)
     units = []
     for node in graph.nodes.values():
-        if node.id not in leaf_ids:
+        if node.id not in descendants:
             continue
         if node.product_type not in (ProductType.CHARM, ProductType.SNAP):
             continue

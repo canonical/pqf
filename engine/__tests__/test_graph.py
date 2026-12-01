@@ -222,6 +222,35 @@ def test_resolve_leaf_units_for_shared_leaf_appears_for_each_consumer():
     assert any(u.product_id == "postgresql-k8s" for u in other_units)
 
 
+def test_resolve_leaf_units_for_nested_products_deduplicates_shared_leaves():
+    nested = {
+        **ROOT_WITH_REF,
+        "id": "nested",
+        "composed_of": [
+            {"ref": "matrix", "introduced_in": "v0"},
+            {"ref": "postgresql-k8s", "introduced_in": "v0"},
+        ],
+    }
+    matrix = {
+        **ROOT_WITH_INLINE,
+        "composed_of": [
+            *ROOT_WITH_INLINE["composed_of"],
+            {"ref": "postgresql-k8s", "introduced_in": "v0"},
+        ],
+    }
+    graph = _build_graph(nested, matrix, STANDALONE_LEAF)
+    units = resolve_leaf_units_for(graph, "nested")
+    assert {unit.product_id for unit in units} == {"synapse", "postgresql-k8s"}
+    assert len(units) == 2
+
+
+def test_composition_cycle_is_rejected():
+    a = {**ROOT_WITH_REF, "id": "a", "composed_of": [{"ref": "b", "introduced_in": "v0"}]}
+    b = {**ROOT_WITH_REF, "id": "b", "composed_of": [{"ref": "a", "introduced_in": "v0"}]}
+    with pytest.raises(ValueError, match="cycle"):
+        _build_graph(a, b)
+
+
 def test_resolve_leaf_units_for_unknown_root_raises():
     graph = _build_graph(ROOT_WITH_INLINE)
     with pytest.raises(ValueError, match="not found in graph"):

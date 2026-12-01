@@ -7,7 +7,7 @@ import MetricsList from '../components/MetricsList'
 import RootMetricsList from '../components/RootMetricsList'
 import LoadingSpinner from '../components/LoadingSpinner'
 import { buildGroupedProducts } from '../lib/groupedPortfolioView'
-import { parseLiteral, type ThresholdInfo } from '../lib/metricOutcome'
+import { aggregateMetric, componentMetricOutcomes, parseLiteral, type ThresholdInfo } from '../lib/metricOutcome'
 
 const SQUAD_TEAMS: Record<string, { label: string; url: string }> = {
   americas: { label: 'AMER', url: 'https://github.com/orgs/canonical/teams/platform-engineering-amer' },
@@ -221,7 +221,16 @@ export default function ProductDetail() {
                       <td style={{ padding: '0.75rem', verticalAlign: 'top' }}>
                         {isRoot && entry.composition && entry.composition.length > 0 ? (
                           <RootMetricsList
-                            composition={entry.composition}
+                            composition={entry.composition.map(component => ({
+                              ...component,
+                              metrics: Object.fromEntries(Object.keys(dimMeta?.outputs ?? {}).map(key => [
+                                key,
+                                aggregateMetric(
+                                  componentMetricOutcomes(component, portfolio.products, dim, key),
+                                  dimMeta?.outputs?.[key]?.informational ? undefined : thresholds[key],
+                                ),
+                              ])),
+                            }))}
                             thresholds={thresholds}
                             metaOutputs={dimMeta?.outputs}
                           />

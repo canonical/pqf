@@ -81,7 +81,7 @@ class DimensionResult:
 
 @dataclass
 class LeafDimensionResult:
-    """Dimension result for one leaf product inside a root product's composition."""
+    """Dimension result for one component inside a root product's composition."""
 
     product_id: str
     repo: str

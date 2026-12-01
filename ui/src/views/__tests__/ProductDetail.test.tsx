@@ -150,6 +150,25 @@ describe('ProductDetail', () => {
     mockWith(mockPortfolio)
   })
 
+  it('shows nested component evidence instead of missing data', () => {
+    const portfolio = structuredClone(portfolioWithComposition())
+    const child = portfolio.products[0]
+    const parent = structuredClone(child)
+    parent.id = 'parent'
+    parent.name = 'Parent'
+    parent.composed_of = [{ product_id: child.id, excluded_from_parent_medal: false }]
+    parent.dimensions.test_verification.metrics = {}
+    parent.dimensions.test_verification.composition = [
+      { product_id: child.id, repo: null, result: 'bronze', metrics: {}, excluded_from_parent_medal: false },
+    ]
+    portfolio.products.unshift(parent)
+    mockWith(portfolio)
+    wrap('parent')
+    const row = screen.getByRole('link', { name: 'test verification' }).closest('tr')!
+    expect(row).toHaveTextContent('65')
+    expect(row).not.toHaveTextContent('Insufficient data')
+  })
+
   it('renders product name as heading', () => {
     wrap('matrix')
     expect(screen.getByRole('heading', { name: 'Matrix (Synapse)' })).toBeInTheDocument()

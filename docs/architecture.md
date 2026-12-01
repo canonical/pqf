@@ -303,7 +303,7 @@ Every node in the product graph has a `product_type`:
 
 | Value | Meaning |
 |-------|---------|
-| `root` | Top-level tracked product entry. Has no source repo of its own. Composed of one or more leaf products. Its result is the worst across all scored leaves. |
+| `root` | Top-level tracked product entry. Has no source repo of its own. Composed of leaf products or other roots. Its result is the worst across in-scope component results. |
 | `charm` | A Juju charm — the primary unit of quality scoring. Has a `source.repo` (and optionally `source.subpath` for mono-repos). |
 | `snap` | A snap package. Same scoring contract as `charm`. |
 
@@ -317,6 +317,10 @@ A leaf product (charm or snap) that appears inside a root's `composed_of` list c
 | **Standalone** | Shared across multiple roots *or* independently tracked in PQF | Own `products/<id>.yaml` file + a `ref: <id>` entry in `composed_of` |
 
 Inline leaves are the common case. Use standalone leaves only when the same charm needs to appear under multiple root products or when the team wants to track it independently on the dashboard.
+
+A root may reference another root using `ref`. Scoring traverses the composition graph to
+find leaves, while assembly evaluates children before parents. Exclusions apply at each
+composition edge, and composition cycles are invalid.
 
 ### `context_refs` — context-only dependencies
 

@@ -8,7 +8,7 @@ from typing import Any
 import yaml
 
 from engine.framework import FrameworkVersion, contract_digest, discover_frameworks, get_framework
-from engine.graph import build_graph
+from engine.graph import build_graph, product_order
 from engine.medal_engine import compute_leaf_product, compute_root_product
 from engine.metric_outcomes import METRIC_SCHEMA_VERSION, parse_metrics, serialize_metrics
 from engine.models import ApplicabilityOutcome, ProductType
@@ -253,18 +253,18 @@ def assemble_portfolio(
                 node.target_medal,
             )
 
-    root_results = {}
-    for node in graph.nodes.values():
+    all_results = dict(leaf_results)
+    for product_id in product_order(graph):
+        node = graph.nodes[product_id]
         if node.product_type == ProductType.ROOT:
-            root_results[node.id] = compute_root_product(
+            all_results[node.id] = compute_root_product(
                 node.id,
                 graph,
-                leaf_results,
+                all_results,
                 dimensions_config,
                 node.target_medal,
             )
 
-    all_results = {**root_results, **leaf_results}
     products_out = [
         _result_to_dict(all_results[node.id], node)
         for node in graph.nodes.values()

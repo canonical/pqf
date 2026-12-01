@@ -123,13 +123,12 @@ def compute_leaf_product(
 def compute_root_product(
     root_id: str,
     graph: ProductGraph,
-    all_leaf_results: dict[str, ProductResult],
+    product_results: dict[str, ProductResult],
     dimensions_config: dict,
     target_medal: str,
 ) -> ProductResult:
     """
-    Compute medals for a root product by aggregating composed leaf results.
-    all_leaf_results: {leaf_product_id: ProductResult}
+    Compute medals for a root product by aggregating its component results.
     """
     target = Medal(target_medal)
     root_node = graph.nodes[root_id]
@@ -138,7 +137,7 @@ def compute_root_product(
     for dim_name, dim_config in dimensions_config.get("dimensions", {}).items():
         leaf_dim_results: list[LeafDimensionResult] = []
         for edge in root_node.composed_of:
-            leaf_result = all_leaf_results.get(edge.product_id)
+            leaf_result = product_results.get(edge.product_id)
             leaf_dim = leaf_result.dimensions.get(dim_name) if leaf_result else None
             if leaf_dim is None:
                 leaf_node = graph.nodes.get(edge.product_id)

@@ -106,6 +106,45 @@ describe('groupedPortfolioView', () => {
     expect(group.leaves[0].outcome.state).toBe('insufficient_data')
   })
 
+  it('resolves a nested root component in metric distribution', () => {
+    const portfolio = structuredClone(mockPortfolio)
+    const parent = structuredClone(portfolio.products[0])
+    parent.id = 'parent'
+    parent.name = 'Parent'
+    parent.composed_of = [{ product_id: 'discourse', excluded_from_parent_medal: false }]
+    parent.dimensions.test_verification = {
+      result: 'bronze', meets_target: false, metrics: {},
+      composition: [{ product_id: 'discourse', repo: null, result: 'bronze', metrics: {}, excluded_from_parent_medal: false }],
+    }
+    portfolio.products.unshift(parent)
+    const group = buildMetricDistributionRows(portfolio, 'test_verification', 'coverage_pct')[0]
+    expect(group.root.outcome).toEqual({ state: 'measured', value: 83 })
+    expect(group.leaves[0].outcome).toEqual({ state: 'measured', value: 83 })
+  })
+
+  it('respects exclusions and unknown evidence within nested products', () => {
+    const portfolio = structuredClone(mockPortfolio)
+    const parent = structuredClone(portfolio.products[0])
+    parent.id = 'parent'
+    parent.composed_of = [{ product_id: 'discourse', excluded_from_parent_medal: false }]
+    parent.dimensions.test_verification = {
+      result: 'bronze', meets_target: false, metrics: {},
+      composition: [{ product_id: 'discourse', repo: null, result: 'bronze', metrics: {}, excluded_from_parent_medal: false }],
+    }
+    const childComposition = portfolio.products[0].dimensions.test_verification.composition!
+    childComposition.push({
+      product_id: 'excluded', repo: null, result: 'insufficient_data',
+      metrics: { coverage_pct: { state: 'insufficient_data', value: null, reason: 'Missing report' } },
+      excluded_from_parent_medal: true,
+    })
+    portfolio.products.unshift(parent)
+    expect(buildMetricDistributionRows(portfolio, 'test_verification', 'coverage_pct')[0].root.outcome)
+      .toEqual({ state: 'measured', value: 83 })
+    childComposition[1].excluded_from_parent_medal = false
+    expect(buildMetricDistributionRows(portfolio, 'test_verification', 'coverage_pct')[0].root.outcome)
+      .toEqual({ state: 'insufficient_data', value: null, reason: 'Missing report' })
+  })
+
   it('builds root -> leaf grouped rows', () => {
     const rows = buildGroupedProducts(mockPortfolio)
     expect(rows).toHaveLength(1)
