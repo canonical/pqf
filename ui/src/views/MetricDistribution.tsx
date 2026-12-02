@@ -476,7 +476,7 @@ export default function MetricDistribution() {
                     const rows = []
                     if (group.rootVisible) {
                       rows.push(
-                        <tr key={group.root.product.id} style={{ borderBottom: '1px solid #e5e5e5', background: '#fafafa' }}>
+                        <tr key={`root:${group.root.product.id}`} style={{ borderBottom: '1px solid #e5e5e5', background: '#fafafa' }}>
                           <td style={{ padding: '0.65rem 0.75rem', minWidth: 0 }}>
                             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                               <VersionLink
@@ -508,7 +508,7 @@ export default function MetricDistribution() {
                     }
                     for (const leaf of [...group.leaves].sort((a, b) => a.product.name.localeCompare(b.product.name))) {
                       rows.push(
-                        <tr key={leaf.product.id} style={{ borderBottom: '1px solid #e5e5e5', background: '#fff' }}>
+                        <tr key={`component:${group.root.product.id}:${leaf.product.id}`} style={{ borderBottom: '1px solid #e5e5e5', background: '#fff' }}>
                           <td style={{ padding: '0.65rem 0.75rem', minWidth: 0 }}>
                             <div style={{ display: 'flex', alignItems: 'center', minWidth: 0 }}>
                               <div style={{ width: '1.25rem', flexShrink: 0, alignSelf: 'stretch', position: 'relative', marginRight: '0.35rem' }}>

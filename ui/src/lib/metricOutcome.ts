@@ -1,4 +1,4 @@
-import type { MetricOutcome } from '../types'
+import type { LeafDimensionResult, MetricOutcome, Product } from '../types'
 
 export interface ThresholdInfo {
   operator: string
@@ -28,6 +28,33 @@ export function meetsThreshold(value: string | number | boolean, threshold: Thre
 
 export function missingMetric(): MetricOutcome {
   return { state: 'insufficient_data', value: null, reason: 'Metric evidence is missing.' }
+}
+
+export function componentMetricOutcomes(
+  component: LeafDimensionResult,
+  products: Product[],
+  dimensionId: string,
+  metricKey: string,
+): MetricOutcome[] {
+  const visit = (item: LeafDimensionResult, ancestors: Set<string>): MetricOutcome[] => {
+    const product = products.find(candidate => candidate.id === item.product_id)
+    if (product?.product_type !== 'root') {
+      return [item.metrics[metricKey] ?? (item.result === 'not_applicable'
+        ? { state: 'not_applicable', value: null, reason: 'This dimension is not applicable.' }
+        : missingMetric())]
+    }
+    if (ancestors.has(product.id)) throw new Error(`Product composition cycle involving ${product.id}`)
+    const composition = product.dimensions[dimensionId]?.composition
+    if (!composition) return [missingMetric()]
+    const path = new Set(ancestors).add(product.id)
+    const outcomes = composition
+      .filter(child => !child.excluded_from_parent_medal)
+      .flatMap(child => visit(child, path))
+    return outcomes.length ? outcomes : [
+      { state: 'not_applicable', value: null, reason: 'No applicable component evidence for this dimension.' },
+    ]
+  }
+  return visit(component, new Set())
 }
 
 /** Unknown evidence must not disappear behind a measured component's success. */

@@ -276,6 +276,24 @@ function wrap(path: string, portfolio = mockPortfolio) {
 }
 
 describe('MetricDistribution route', () => {
+  it('renders a nested root in both contexts without duplicate row identities', async () => {
+    const portfolio = structuredClone(mockPortfolio)
+    const parent = portfolio.products.find(product => product.id === 'aardvark')!
+    parent.composed_of!.push({ product_id: 'discourse', excluded_from_parent_medal: false })
+    parent.dimensions.test_verification.composition!.push({
+      product_id: 'discourse', repo: null, result: 'bronze', metrics: {},
+      excluded_from_parent_medal: false,
+    })
+    const errors = vi.spyOn(console, 'error').mockImplementation(() => {})
+    try {
+      wrap('/dimensions/test_verification/metrics/coverage_pct', portfolio)
+      expect(await screen.findAllByRole('link', { name: 'Discourse' })).toHaveLength(2)
+      expect(errors.mock.calls.some(args => String(args[0]).includes('same key'))).toBe(false)
+    } finally {
+      errors.mockRestore()
+    }
+  })
+
   it('shows values without verbose reasons in the comparison table', async () => {
     const portfolio = structuredClone(mockPortfolio)
     const product = portfolio.products[6]

@@ -7,7 +7,7 @@ import type {
   Result,
   MetricOutcome,
 } from '../types'
-import { aggregateMetric, meetsThreshold, missingMetric, parseLiteral } from './metricOutcome'
+import { aggregateMetric, componentMetricOutcomes, meetsThreshold, missingMetric, parseLiteral } from './metricOutcome'
 
 export type MetricTierStatus = 'pass' | 'fail' | 'na'
 export type GapClass = 'at_target' | 'exceeds_target' | 'below_target' | 'not_applicable'
@@ -187,15 +187,6 @@ export function isMetricApplicableToTier(
   return Object.keys(criteria).some((criterion) => criterion.startsWith(`${metricKey} `))
 }
 
-function getCompositionMetricOutcome(
-  rootEntry: DimensionEntry,
-  leafProductId: string,
-  metricKey: string,
-): MetricOutcome | undefined {
-  const compositionEntry = (rootEntry.composition ?? []).find((leaf) => leaf.product_id === leafProductId)
-  return compositionEntry?.metrics?.[metricKey]
-}
-
 function buildMetricRow(
   product: Product,
   entry: DimensionEntry,
@@ -272,13 +263,18 @@ export function buildMetricDistributionRows(
     gold: informational ? [] : meta?.medals?.gold?.criteria ?? [],
   }
   return groupedRows.map((group) => {
-    const leafValues = group.leaves.map((leaf) => (
-      getCompositionMetricOutcome(group.root.entry, leaf.product.id, metricKey)
-      ?? leaf.entry.metrics[metricKey] ?? missingMetric()
-    ))
     const composition = group.root.entry.composition
+    const componentOutcome = (component: NonNullable<DimensionEntry['composition']>[number]) =>
+      deriveRootMetricOutcome(criteria, metricKey, componentMetricOutcomes(component, portfolio.products, dimensionId, metricKey))
+    const leafValues = group.leaves.map((leaf) => {
+      const component = composition?.find(item => item.product_id === leaf.product.id)
+      return component ? componentOutcome(component)
+        : leaf.entry.metrics[metricKey] ?? missingMetric()
+    })
     const inScopeValues = composition && composition.length > 0
-      ? composition.filter(leaf => !leaf.excluded_from_parent_medal).map(leaf => leaf.metrics[metricKey] ?? missingMetric())
+      ? composition.filter(leaf => !leaf.excluded_from_parent_medal).flatMap(
+        leaf => componentMetricOutcomes(leaf, portfolio.products, dimensionId, metricKey),
+      )
       : leafValues.filter((_, index) => {
         const leafId = group.leaves[index].product.id
         return !(group.root.product.composed_of ?? []).find(leaf => leaf.product_id === leafId)?.excluded_from_parent_medal

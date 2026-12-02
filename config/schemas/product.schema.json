@@ -85,7 +85,7 @@
     "ComposedEntry": {
       "oneOf": [
         {
-          "description": "Reference to a standalone leaf product defined in products/<id>.yaml.",
+          "description": "Reference to a standalone product defined in products/<id>.yaml.",
           "type": "object",
           "required": ["ref", "introduced_in"],
           "additionalProperties": false,
@@ -93,7 +93,7 @@
             "ref": {
               "type": "string",
               "pattern": "^[a-z0-9][a-z0-9-]*$",
-              "description": "product_id of the standalone leaf product YAML."
+              "description": "product_id of the standalone product YAML."
             },
             "introduced_in": {"$ref": "#/definitions/VersionId"},
             "retired_in": {"$ref": "#/definitions/VersionId"},

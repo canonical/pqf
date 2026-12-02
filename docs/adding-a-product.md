@@ -35,7 +35,8 @@ role; version IDs do not permanently mean active or upcoming.
 
 Create `products/<product-id>.yaml`. Use lowercase hyphenated IDs (e.g., `discourse`, `matrix`, `wordpress-k8s`).
 
-Every product YAML has a root node (`product_type: root`) that owns one or more leaf products (`product_type: charm` or `snap`) declared in `composed_of`.
+A product can be a standalone charm or snap, or a root whose `composed_of` contains
+charms, snaps, and references to other standalone products, including roots.
 
 ### Example 1: Single-charm product
 
@@ -61,7 +62,7 @@ composed_of:
     allure_report_url: "https://canonical.github.io/netbox-k8s-operator/_latest"
 ```
 
-### Example 2: Multi-charm product with context refs
+### Example 2: Multi-charm product with a shared product
 
 ```yaml
 id: wazuh
@@ -87,13 +88,13 @@ composed_of:
     introduced_in: v1
     source:
       repo: canonical/wazuh-indexer-operator
-context_refs:
-  - label: "Traefik K8s"
-    repo: canonical/traefik-k8s-operator
+  - ref: traefik-k8s
+    introduced_in: v0
 ```
 
 Here `wazuh-indexer` is absent from V0's product set entirely — including search, aggregate counts,
-and the parent's roll-up — and joins the product set in V1.
+and the parent's roll-up — and joins the product set in V1. Traefik is a separately tracked root;
+its in-scope component results roll up into Wazuh. Composition cycles are rejected.
 
 ### Documentation scope and reviewed exemptions
 

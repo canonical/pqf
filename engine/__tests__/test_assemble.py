@@ -235,6 +235,91 @@ def test_root_dimension_has_composition(portfolio):
     assert dim["composition"][0]["result"] == "bronze"
 
 
+def test_nested_root_contributes_its_scored_result(repo_fixture):
+    parent = {
+        "id": "a-parent",
+        "product_type": "root",
+        "name": "Parent",
+        "lifecycle": "stable",
+        "introduced_in": "v0",
+        "targets": {"v0": "gold", "v1": "gold"},
+        "composed_of": [
+            {"ref": "matrix", "introduced_in": "v0"},
+            {
+                "id": "direct",
+                "product_type": "charm",
+                "introduced_in": "v0",
+                "source": {"repo": "canonical/direct"},
+            },
+        ],
+    }
+    (repo_fixture["products_dir"] / "a-parent.yaml").write_text(yaml.safe_dump(parent))
+    _write_computed_file(
+        repo_fixture["computed_dir"],
+        framework_version="v0",
+        selected_framework=repo_fixture["v0"],
+    )
+    path = repo_fixture["computed_dir"] / "versions/v0/matrix.json"
+    payload = json.loads(path.read_text())
+    payload["leaf_metrics"]["direct"] = {
+        "test_verification": {"coverage_pct": serialize_metric_outcome(measured(95))},
+        "documentation": {"has_readme": serialize_metric_outcome(measured(True))},
+    }
+    path.write_text(json.dumps(payload))
+    portfolio = assemble.assemble_portfolio(
+        repo_fixture["products_dir"],
+        repo_fixture["computed_dir"],
+        repo_fixture["frameworks"],
+        repo_fixture["v0"],
+        "revision",
+    )
+    products = {product["id"]: product for product in portfolio["products"]}
+    dimension = products["a-parent"]["dimensions"]["test_verification"]
+    assert dimension["result"] == "bronze"
+    assert dimension["composition"][0]["product_id"] == "matrix"
+    assert dimension["composition"][0]["result"] == "bronze"
+
+
+@pytest.mark.parametrize(
+    ("exclude", "missing", "expected"),
+    [(True, False, "not_applicable"), (False, True, "insufficient_data")],
+)
+def test_nested_root_preserves_exclusions_and_unknowns(repo_fixture, exclude, missing, expected):
+    parent = {
+        "id": "a-parent",
+        "product_type": "root",
+        "name": "Parent",
+        "lifecycle": "stable",
+        "introduced_in": "v0",
+        "targets": {"v0": "gold", "v1": "gold"},
+        "composed_of": [
+            {"ref": "matrix", "introduced_in": "v0", "excluded_from_parent_medal": exclude}
+        ],
+    }
+    (repo_fixture["products_dir"] / "a-parent.yaml").write_text(yaml.safe_dump(parent))
+    _write_computed_file(
+        repo_fixture["computed_dir"],
+        framework_version="v0",
+        selected_framework=repo_fixture["v0"],
+    )
+    if missing:
+        path = repo_fixture["computed_dir"] / "versions/v0/matrix.json"
+        payload = json.loads(path.read_text())
+        payload["leaf_metrics"]["synapse"].pop("test_verification")
+        path.write_text(json.dumps(payload))
+    portfolio = assemble.assemble_portfolio(
+        repo_fixture["products_dir"],
+        repo_fixture["computed_dir"],
+        repo_fixture["frameworks"],
+        repo_fixture["v0"],
+        "revision",
+    )
+    parent_result = next(
+        product for product in portfolio["products"] if product["id"] == "a-parent"
+    )
+    assert parent_result["dimensions"]["test_verification"]["result"] == expected
+
+
 def test_root_product_has_current_status(portfolio):
     matrix = next(p for p in portfolio["products"] if p["id"] == "matrix")
     assert matrix["current_result"] == "bronze"
