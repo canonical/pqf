@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:23:03.443895+00:00",
+  "generated_at": "2026-12-07T09:24:13.494863+00:00",
   "metric_schema_version": 1,
   "framework": {
     "id": "v0",
@@ -359,7 +359,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: tutorial.md contains a complete step-by-step guided deployment exercise with setup, verification, and teardown. How-to: Multiple how-to guides with task-oriented instructions exist (configure.md, upgrade.md, back-up-restore.md). Reference: Technical reference material is present including configurations.md, actions.md, integrations.md, and charm-architecture.md with factual descriptions of interfaces and architecture. Explanation: security.md and charm-architecture.md contain conceptual discussion explaining design choices, risks, and architectural rationale."
+                  "reason": "Tutorial: tutorial.md provides a complete step-by-step guided deployment exercise with actual commands and verification steps. How-to: configure.md, upgrade.md, back-up-restore.md contain task-oriented instructions for specific operational outcomes. Reference: charm-architecture.md provides factual technical descriptions with diagrams of system components and design; integrations.md describes interface specifications; actions.md and configurations.md reference external technical specifications. Explanation: security.md discusses security concepts, risks, and design considerations to build understanding of threat models and operational constraints."
                 }
               },
               "excluded_from_parent_medal": false
@@ -716,7 +716,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: Meaningful step-by-step deployment guide in tutorial.md showing how to deploy Bacula server with S3 and PostgreSQL integration. How-to: Multiple task-oriented guides including integrating with backup-integrator, using Baculum web interface, and upgrading charms. Reference: Extensive factual documentation covering actions, configurations, integrations/relations, and architecture details for all three charms. Explanation: Security overview discussing Bacula security issues and protections with substantive technical content about encryption, TLS, and security configurations."
+                  "reason": "Tutorial: Comprehensive step-by-step deployment guide in tutorial.md with working example deploying bacula-server, S3, PostgreSQL. How-to: Multiple task-oriented guides including using Baculum, integrating backup-integrator, and upgrading charms. Reference: Detailed technical specifications including actions, configurations, integrations, and architecture diagrams for all three charms. Explanation: Security overview discussing Bacula security issues and backup integrator considerations."
                 }
               },
               "excluded_from_parent_medal": false
@@ -747,7 +747,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: Contains a complete hands-on deployment guide walking through deploying bacula-server, integrating S3 and PostgreSQL, accessing Baculum UI with specific commands and verification steps. How-to: Multiple task-oriented guides including using Baculum web interface, integrating with backup-integrator, and upgrading charms. Reference: Extensive factual documentation of actions, configurations, integrations (relations), and architecture diagrams with technical specifications. Explanation: Security overview discussing Bacula security issues and design tradeoffs, plus conceptual overview of backup charm architecture and storage options."
+                  "reason": "Tutorial: docs/tutorial.md contains a complete learning-oriented walkthrough deploying bacula-server with S3, PostgreSQL, creating credentials, and accessing Baculum. How-to: Multiple task-oriented guides exist including how-to/use-baculum.md (managing backups/restores), how-to/integrate-with-backup-integrator-charm.md (integration tasks), and how-to/upgrade.md (upgrade procedures). Reference: Extensive factual documentation covers actions, configurations, integrations (relations with interfaces and commands), and detailed architecture specifications for all three charms including component diagrams and event listings. Explanation: explanation/security.md provides conceptual discussion of security design choices and explanation/index.md frames conceptual understanding, while reference/architecture/index.md explains the Bacula architecture rationale and storage design decisions."
                 }
               },
               "excluded_from_parent_medal": false
@@ -778,7 +778,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, accessing Baculum, and cleanup. How-to: Multiple task-oriented guides including using Baculum web interface, integrating with backup-integrator, and upgrading charms. Reference: Comprehensive technical documentation including actions (links to Charmhub), configurations (links to Charmhub), integrations (detailed relation interfaces and examples), and architecture documents describing components, Juju events, and code structure. Explanation: Security overview discusses Bacula security issues and current protection limitations with substantive content."
+                  "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, accessing Baculum, and cleanup. How-to: Multiple task-oriented guides for using Baculum, integrating with backup-integrator, and upgrading charms. Reference: Extensive factual descriptions of actions, configurations, integrations/relations, and detailed architecture documentation for all three charms. Explanation: Security overview discussing Bacula security issues and protections, providing conceptual understanding of security design choices."
                 }
               },
               "excluded_from_parent_medal": false
@@ -810,7 +810,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, including step-by-step commands and verification. How-to: Multiple task-oriented guides covering integration with backup-integrator, using Baculum interface, and upgrading charms. Reference: Extensive factual descriptions of actions, configurations, integrations/relations, and architecture for all three charms. Explanation: Discusses security concepts and design choices, including omitted protections and architectural rationale."
+                  "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, accessing Baculum, with step-by-step commands and verification. How-to: Multiple task-oriented guides including integrating with backup-integrator, using Baculum for backup/restore, and upgrading charms. Reference: Extensive factual descriptions including actions, configurations, integrations (relations with interfaces and commands), and detailed architecture documentation for all three charms. Explanation: Security overview discussing Bacula security issues and protections, providing conceptual understanding of security design choices."
                 }
               },
               "excluded_from_parent_medal": false
@@ -1229,7 +1229,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial (1 point): getting-started.md provides a complete hands-on walkthrough with specific commands to deploy, configure, and test the Chrony charm. How-to (1 point): Multiple task-oriented guides exist including enable-nts.md, setup-time-sources.md, and upgrade.md with specific instructions for discrete tasks. Reference (1 point): charm-architecture.md provides factual technical information about the system architecture, components, ports, and code structure with diagrams. Explanation (1 point): The architecture document and NTS how-to include conceptual discussions explaining what NTS is, why it's needed, and how the charm operates rather than just procedural steps."
+                  "reason": "Tutorial (1 point): getting-started.md provides a complete learning-oriented walkthrough deploying Chrony, configuring sources, using it as a time server, and enabling NTS with hands-on steps. How-to (1 point): Multiple task-oriented guides exist including setup-time-sources.md (configuring NTP/NTS sources), enable-nts.md (enabling NTS via integration or configuration), and upgrade.md (upgrading the charm). Reference (1 point): charm-architecture.md provides factual technical descriptions of the charm's architecture, components, how chrony runs via systemd, port 123/udp usage, and code structure overview. Explanation (0 points counted, but partial): charm-architecture.md contains some conceptual discussion about machine charms, metrics collection, and COS integration, though explanation content is limited compared to other modes. Total: 4 points as all four modes have meaningful content."
                 }
               },
               "excluded_from_parent_medal": false
@@ -1260,7 +1260,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: docs/tutorial.md contains a complete learning-oriented walkthrough deploying Chrony client charm with prerequisites, step-by-step commands, and configuration exercises. How-to: docs/how-to/integrate-with-cos.md and upgrade.md provide task-oriented instructions for specific operations (COS integration, upgrading). Reference: docs/reference/ contains factual descriptions including charm architecture diagram, metrics list, integrations with interfaces, configurations link, and Juju events. Explanation: docs/explanation/security.md discusses security concepts including risks and patch management, building conceptual understanding."
+                  "reason": "Tutorial: docs/tutorial.md contains a complete learning-oriented walkthrough deploying the Chrony client charm with prerequisites, setup steps, deployment commands, and configuration. How-to: docs/how-to/integrate-with-cos.md provides task-oriented instructions for integrating with COS, including specific commands and prerequisites. Reference: Multiple files provide factual technical information - configurations.md lists configuration options, integrations.md describes interfaces, metrics.md lists all available metrics with descriptions, and charm-architecture.md documents the system architecture, components, and Juju lifecycle events. Explanation: docs/explanation/security.md discusses security concepts including risks, attack surface, and patch management strategy."
                 }
               },
               "excluded_from_parent_medal": false
@@ -1537,7 +1537,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 2,
-                  "reason": "How-to (1 point): The upgrade.md file provides task-oriented instructions for upgrading the cloudflared charm with specific commands and verification steps. Reference (1 point): The upgrade documentation includes factual descriptions of commands (juju refresh, juju status) and their usage. No tutorial content providing a learning-oriented guided exercise is present. No explanation content discussing concepts or design choices is present. The changelog contains only metadata without substantive content."
+                  "reason": "How-to: The upgrade.md file provides task-oriented instructions for upgrading the cloudflared charm with specific commands and verification steps. Reference: The upgrade.md contains factual descriptions of commands (juju refresh, juju status) with their usage. No tutorial (no learning-oriented guided exercise for beginners) or explanation (no conceptual discussion of design choices or why things work as they do) content is present. The changelog contains only metadata without meaningful content."
                 }
               },
               "excluded_from_parent_medal": false
@@ -1796,7 +1796,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: 'getting-started.md' provides a step-by-step guided deployment exercise with concrete commands and verification steps. How-to: Multiple task-oriented guides exist including 'cache-content-with-openstack-swift.md' (configuring Swift storage) and 'upgrade.md' (upgrading the charm). Reference: Extensive factual documentation covers actions, configurations, integrations (relation endpoints with interface details), charm architecture (containers, events, code structure), and external access requirements. Explanation: 'security.md' provides conceptual discussion of machine-in-the-middle attacks and caching sensitive data risks with good practices, building understanding of security design choices."
+                  "reason": "Tutorial: getting-started.md contains a step-by-step guided exercise deploying the charm and integrating it with backend and ingress. How-to: Multiple task-oriented guides present (cache-content-with-openstack-swift.md shows how to configure Swift caching, upgrade.md shows how to upgrade the charm). Reference: Multiple reference documents exist with factual descriptions (actions.md links to action reference, configurations.md links to configuration reference, integrations.md describes relation endpoints with interfaces and commands, charm-architecture.md describes containers and technical architecture, external-access.md describes configuration requirements). Explanation: security.md discusses security concepts including machine-in-the-middle attacks and caching sensitive data with rationale and good practices."
                 }
               },
               "excluded_from_parent_medal": false
@@ -1997,7 +1997,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: deploy-with-ingress-configurator-and-haproxy.md provides a complete step-by-step guided exercise deploying Content Cache with ingress, including commands and expected outcomes. How-to: Multiple guides with task-oriented instructions (enable-cos.md shows integrating Grafana Agent, enable-https.md shows connecting to HTTPS backends, hash-client-ip-addresses-in-logs.md shows enabling IP hashing, upgrade.md shows refresh command). Reference: components.md describes the charms and their relations, deployment-architecture.md documents required components and supported relations with tables. Explanation: caching-behavior.md discusses cache miss/hit flow and eviction mechanisms, charm-design.md explains port allocation and storage decisions, security.md discusses TLS and authentication design choices. All four modes contain substantial actual content beyond headings."
+                  "reason": "Tutorial: deploy-with-ingress-configurator-and-haproxy.md provides a complete step-by-step guided exercise deploying content-cache with ingress-configurator and haproxy, including setup verification steps. How-to: Multiple guides with task-oriented instructions including enable-https.md (connecting to HTTPS backends with certificate setup), hash-client-ip-addresses-in-logs.md (configuring IP hashing), enable-cos.md (COS integration), and upgrade.md (refresh command). Reference: components.md describes the charms and their relations, deployment-architecture.md details supported relations and use cases with technical specifics. Explanation: caching-behavior.md discusses cache miss/hit flow and eviction mechanisms, charm-design.md explains port allocation and storage decisions, security.md covers TLS and authentication design choices."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2028,7 +2028,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: deploy-with-ingress-configurator-and-haproxy.md provides a complete step-by-step guided exercise deploying content-cache with ingress components (1 point). How-to: Multiple guides with task-oriented instructions including enable-https.md (connecting to HTTPS backends), enable-cos.md (enabling observability), hash-client-ip-addresses-in-logs.md (configuring IP hashing), and upgrade.md (upgrading the charm) (1 point). Reference: components.md describes the charms in the project, deployment-architecture.md documents relations and integration patterns, and the changelog lists configuration options and relations throughout (1 point). Explanation: caching-behavior.md discusses cache miss/hit flow and expiry mechanisms, charm-design.md explains design decisions around static-only caching and port allocation, and security.md covers TLS, authentication, and security trade-offs (1 point)."
+                  "reason": "Tutorial: The 'Deploy with ingress-configurator and haproxy' tutorial provides a complete step-by-step guided exercise with commands and verification steps. How-to: Multiple how-to guides cover specific tasks (enable COS, enable HTTPS, hash client IPs, upgrade). Reference: Components page describes charms and their interfaces; deployment-architecture describes relations, endpoints, and integration requirements; caching-behavior and charm-design explain technical details like nginx directives, port allocation, and cache storage paths. Explanation: Security, caching-behavior, and charm-design pages discuss concepts, design rationales, and trade-offs without being step-by-step instructions."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2203,7 +2203,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 3,
-                  "reason": "Tutorial (1 point): getting-started.md provides a learning-oriented walkthrough deploying the charm with setup instructions and integration steps. How-to (1 point): manage-users.md and upgrade.md contain task-oriented instructions for specific operations like creating users, listing users, removing users, configuring authentication type, and upgrading the charm. Reference (0 points): No technical reference documentation of APIs, configuration options, or command interfaces is present. Explanation (1 point): The index.md provides conceptual discussion explaining what the charm does, its relationship to Squid, the subordinate charm concept, and the authentication use case it addresses."
+                  "reason": "Tutorial (1 point): getting-started.md provides a complete learning-oriented walkthrough from setup through deployment and integration. How-to (1 point): manage-users.md and upgrade.md contain task-oriented instructions for specific outcomes like creating users, removing users, and upgrading the charm. Reference (0 points): No factual interface/command/configuration documentation is present; the docs show usage examples but not systematic reference material. Explanation (1 point): index.md contains conceptual discussion explaining what the charm is, how it relates to Squid, the subordinate charm relationship, and the forward proxy use case context."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2410,7 +2410,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: docs/tutorial.md contains a complete guided exercise deploying Discourse with step-by-step instructions, prerequisites, and validation steps. How-to: Multiple how-to guides provide task-oriented instructions (configure-hostname.md, configure-s3.md, configure-smtp.md, configure-saml.md, backup-and-restore.md, upgrade.md, access-the-rails-console.md). Reference: Extensive reference material covers actions, configurations, integrations, plugins, charm architecture, versioning, and external access requirements. Explanation: docs/explanation/security.md provides conceptual discussion of security risks, DOS attacks, CORS policies, and best practices for understanding design choices."
+                  "reason": "Tutorial: docs/tutorial.md contains a complete step-by-step guided deployment exercise with prerequisites, setup steps, and cleanup. How-to: Multiple how-to guides with task-oriented instructions exist (configure-hostname.md, configure-s3.md, configure-smtp.md, configure-saml.md, backup-and-restore.md, upgrade.md, access-the-rails-console.md). Reference: Extensive reference material including actions.md, configurations.md, integrations.md, plugins.md, versioning.md, charm-architecture.md with technical specifications and interface descriptions. Explanation: docs/explanation/security.md provides conceptual discussion on security risks, best practices, and design rationale around DOS attacks, encryption, CORS policies, etc."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2439,9 +2439,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: tutorial.md contains a complete step-by-step guided exercise deploying nginx-ingress-integrator with WordPress, including setup, deployment, testing, and configuration changes. How-to: Multiple guides provide task-oriented instructions (add-the-nginx-route-relation.md, enable-owasp-modsecurity.md, secure-an-ingress-with-tls.md, support-multiple-relations.md, upgrade.md). Reference: architecture.md provides detailed technical descriptions of charm structure, events, and components; integrations.md lists integration points. Explanation: security.md discusses security concepts and design choices; what-is-ingress.md explains ingress concepts and the charm's purpose."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2910,9 +2910,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Two complete step-by-step guided exercises present - 'simple-deployment.md' teaches deploying bind and dns-integrator, while 'secondary-and-resolver.md' teaches adding secondary servers. How-to: 'upgrade.rst' provides task-oriented instructions for upgrading charms. Reference: Multiple pages contain factual descriptions - 'components.md' lists all charms and snaps, 'bind-charm-architecture.md' and 'dns-policy-charm-architecture.md' describe internal charm structure with module details, and 'project-architecture.md' shows deployment patterns with integration points. Explanation: 'project-overview.md' discusses design decisions like the dns_record interface, conflict handling philosophy, and hidden primary architecture; 'security.md' explains security considerations and best practices. All four modes have meaningful actual content beyond just headings."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2941,9 +2941,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Two complete step-by-step guided exercises present - 'simple-deployment.md' teaches deploying bind and dns-integrator with hands-on queries, and 'secondary-and-resolver.md' extends this by deploying secondary DNS and resolver with verification steps. How-to: 'upgrade.rst' provides task-oriented instructions for upgrading charms. Reference: Multiple files contain factual descriptions - 'components.md' lists all charms and snaps, 'bind-charm-architecture.md' and 'dns-policy-charm-architecture.md' describe internal module structures with diagrams, and 'project-architecture.md' documents the integration patterns. Explanation: 'project-overview.md' discusses design choices around the dns_record interface, merge handling, and policy layers; 'security.md' explains security concepts and configurations. All four modes have substantial actual content."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -2972,9 +2972,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Contains two detailed, learning-oriented guided exercises (simple-deployment.md and secondary-and-resolver.md) that walk users through deploying DNS charms step-by-step. How-to: Contains task-oriented instructions for upgrading charms (upgrade.rst) and contributing to documentation (contribute.rst). Reference: Contains factual descriptions of components (components.md), project architecture (project-architecture.md), bind charm architecture (bind-charm-architecture.md), and DNS policy charm architecture (dns-policy-charm-architecture.md) with diagrams and technical details. Explanation: Contains conceptual discussion in project-overview.md (covering dns_record interface, conflict handling, policy layer design) and security.md (discussing security considerations and best practices)."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3003,9 +3003,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Two complete step-by-step guided exercises with setup, deployment steps, and verification (simple-deployment.md and secondary-and-resolver.md). How-to: Task-oriented instructions for upgrading charms (upgrade.rst) and contributing (contribute.rst). Reference: Factual descriptions of components, architecture diagrams with module descriptions for bind and dns-policy charms, and project architecture details (components.md, bind-charm-architecture.md, dns-policy-charm-architecture.md, project-architecture.md). Explanation: Conceptual discussion of dns_record interface design, request merging philosophy, policy layer rationale, and security considerations (project-overview.md, security.md)."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3034,9 +3034,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Two complete step-by-step tutorials guide users through deploying DNS servers with actual commands and verification steps. How-to: Upgrade guide provides task-oriented instructions for refreshing charms. Reference: Multiple pages document components, architecture diagrams, and technical module descriptions. Explanation: Multiple pages discuss concepts including project overview, dns_record interface design, request merging, policy layer, and security considerations."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3066,9 +3066,9 @@
                   "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Two complete step-by-step guided exercises ('simple-deployment.md' and 'secondary-and-resolver.md') walk users through deploying DNS servers with actual commands and verification steps. How-to: 'upgrade.rst' provides task-oriented instructions for upgrading charms with concrete commands. Reference: Multiple documents ('components.md', 'bind-charm-architecture.md', 'dns-policy-charm-architecture.md', 'project-architecture.md') contain factual descriptions of system architecture, components, modules, and their interactions with diagrams. Explanation: 'project-overview.md' and 'security.md' provide conceptual discussion of design choices (dns_record interface design, conflict handling philosophy, hidden primary architecture) and security considerations without being task-oriented instructions."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3098,9 +3098,9 @@
                   "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Two complete step-by-step guided exercises with setup, deployment, verification steps (simple-deployment.md and secondary-and-resolver.md). How-to: Task-oriented upgrade instructions with concrete commands across multiple charms (upgrade.rst). Reference: Extensive factual descriptions including component list, architecture diagrams with module relationships for bind and dns-policy charms, project architecture with integration details (components.md, bind-charm-architecture.md, dns-policy-charm-architecture.md, project-architecture.md). Explanation: Conceptual discussion covering dns_record interface design, request handling philosophy, conflict resolution approach, policy layer rationale, security considerations (project-overview.md, security.md)."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3430,7 +3430,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: Contains three full guided exercises with concrete steps (deploy-falco, deploy-falcosidekick, end-to-end). How-to: Multiple task-oriented guides for configuring repositories, TLS, COS integration, troubleshooting, and upgrades. Reference: Extensive factual descriptions including actions, configurations, integrations, architecture diagrams, and metrics. Explanation: Two discussion documents on charm design patterns and security model with risks and data handling."
+                  "reason": "Tutorial: Multiple complete learning-oriented guided exercises (getting-started.md, deploy-falcosidekick.md, end-to-end-deployment.md) walk users through deploying Falco and Falcosidekick step by step. How-to: Task-oriented instructions cover configuring custom repositories, OCI rules, TLS/ingress, integrating with COS, troubleshooting, and upgrading. Reference: Factual descriptions include actions, configurations, integrations (with interface details, supported charms, examples), architecture diagrams, and metrics endpoints. Explanation: Discussions build understanding of charm design patterns (architecture, module responsibilities, configuration flow) and security model (risks, data handling, trust boundaries)."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3461,7 +3461,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: Contains three complete guided exercises with concrete steps and verification (deploy-falco, deploy-falcosidekick, end-to-end-deployment). How-to: Multiple task-oriented guides for configuring repositories, TLS, COS integration, troubleshooting, and upgrading. Reference: Technical details including actions, configurations, integrations, architecture diagrams, and metrics endpoints. Explanation: Discusses charm design patterns, security model, trust boundaries, risks, and data handling. All four modes have substantial content beyond headings."
+                  "reason": "Tutorial: Contains three detailed learning-oriented guided exercises (deploy-falco, deploy-falcosidekick, end-to-end-deployment) with step-by-step instructions for learners. How-to: Multiple task-oriented guides present for specific outcomes (configure-custom-repository, configure-custom-rules-oci, configure-tls-ingress, integrate-with-cos, troubleshoot, upgrade). Reference: Extensive factual technical content covering actions, configurations, integrations, architecture diagrams with sequence/flow charts, and metrics endpoints. Explanation: Discussion building understanding through charm-design (design patterns, architecture decisions) and security (threat model, data handling, risks)."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3634,7 +3634,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: getting-started.md contains a step-by-step guided exercise for deploying Gateway API integrator with Flask. How-to: Multiple guides provide task-oriented instructions (configure-external-hostname.md, configure-hsts.md, enforce-https.md, provide-certificate.md, etc.). Reference: charm-architecture.md describes components, events, and interfaces; deployment-architecture.md describes system architecture; actions.md references action documentation. Explanation: security-overview.md discusses security concepts; workflow.md explains charm behavior; design.md covers design choices."
+                  "reason": "Tutorial: 'getting-started.md' provides step-by-step deployment instructions with prerequisites and verification steps. How-to: Multiple how-to guides cover specific tasks like selecting gateway class, configuring hostname, providing certificates, enforcing HTTPS, configuring HSTS, and getting endpoints. Reference: 'actions.md', 'charm-architecture.md', and 'deployment-architecture.md' provide technical specifications, component descriptions, OCI images, Juju events, and architecture diagrams. Explanation: 'workflow.md', 'design.md', and 'security-overview.md' discuss charm behavior, design principles, security considerations, and conceptual understanding."
                 }
               },
               "excluded_from_parent_medal": false
@@ -3785,7 +3785,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: deploy-and-verify-on-kubernetes.rst provides a complete learning-oriented walkthrough deploying gopkg-k8s, verifying it, and fetching a module. How-to: Multiple task-oriented guides exist (configure-ingress.rst, configure-hostname-and-check-go-import.rst, integrate-with-cos.rst, upgrade-the-charm.rst, troubleshoot-deployment.rst). Reference: charm-configuration.rst describes the hostname option; integrations.rst documents endpoints, metrics, logs, and alert rules; platforms-and-prerequisites.rst lists supported architectures and required tooling. Explanation: gopkg-service.rst explains what gopkg.in does and why it matters; ingress.rst discusses how request routing works. All four modes contain substantial actual content."
+                  "reason": "Tutorial: deploy-and-verify-on-kubernetes.rst provides a complete learning-oriented walkthrough from prerequisites through deployment, verification, and cleanup. How-to: Multiple task-oriented guides exist (configure-ingress.rst, configure-hostname-and-check-go-import.rst, integrate-with-cos.rst, upgrade-the-charm.rst, troubleshoot-deployment.rst) with actual procedures. Reference: charm-configuration.rst documents the hostname option and its mapping; integrations.rst describes endpoints, metrics, logs, and alert rules; platforms-and-prerequisites.rst lists supported architectures and required tools. Explanation: gopkg-service.rst explains what gopkg.in does and why it exists; ingress.rst discusses how request routing works and design choices around TLS termination and hostname settings."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4085,7 +4085,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: getting-started.md contains a step-by-step guided deployment exercise with commands and verification steps. How-to: Multiple guides provide task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, deploy-with-terraform.md). Reference: Technical specifications exist for relation endpoints, protocols (FTP, gRPC, HTTP/2), resource requirements, and Terraform module parameters. Explanation: Dedicated pages discuss high availability architectures, security practices/threat models, and project architecture concepts."
+                  "reason": "Tutorial: getting-started.md contains a step-by-step guided deployment exercise with commands and verification steps. How-to: Multiple guides provide task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, integrate-with-non-charm-workload.md). Reference: Extensive factual documentation exists covering relation endpoints, resource requirements, protocols (FTP, gRPC, HTTP/2), Terraform module specifications, and changelog entries. Explanation: Multiple conceptual discussions present, including security practices with threat analysis, high-availability architecture patterns, and project architecture overview."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4116,7 +4116,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: getting-started.md contains a complete step-by-step guided deployment exercise with requirements, deployment commands, and verification steps. How-to: Multiple task-oriented guides exist (upgrade.md, integrate-non-charm-workload.md, integrate-tcp-non-charm-workload.md, add-features-to-ingress-requirer.md, loadbalancing-grpc.md, route-multiple-workloads.md) with specific procedural instructions. Reference: Technical interface documentation exists (cache-config.md, gateway-route.md) describing databag fields, relation schemas, and configuration parameters. Explanation: Conceptual discussion material exists (modes-of-operation.md, gateway-route.md, haproxy-route-tcp.md) explaining architecture, design choices, how components work, and constraints."
+                  "reason": "Tutorial: getting-started.md contains a complete step-by-step guided exercise deploying ingress-configurator with Gateway API, including setup, deployment, configuration, and verification steps. How-to: Multiple task-oriented guides present, including upgrade.md, haproxy integration guides (integrate-non-charm-workload.md, integrate-tcp-non-charm-workload.md, add-features-to-ingress-requirer.md, loadbalancing-grpc.md), and gateway-api guides (add-features-to-ingress-requirer.md, route-multiple-workloads.md). Reference: gateway-route.md and cache-config.md provide factual descriptions of relation interfaces including databag fields and their meanings. Explanation: modes-of-operation.md, gateway-route.md, and haproxy-route-tcp.md contain conceptual discussion explaining architecture, design choices, constraints, and how components work together."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4147,7 +4147,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: getting-started.md contains a step-by-step guided deployment exercise with commands and verification steps. How-to: Multiple guides with task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, integrate-with-non-charm-workload.md). Reference: relation-endpoints.md lists interfaces and supported charms; resource-requirements.md specifies CPU/memory/disk; spoe-auth-support.md and ftp-support.md describe technical specifications and limitations. Explanation: high-availability.md and security.md discuss concepts, design choices, and understanding of HA configurations and security practices."
+                  "reason": "Tutorial: The getting-started guide walks through deploying HAProxy with backend integration and TLS configuration. How-to: Multiple guides cover specific tasks like configuring backends, enabling DDoS protection, and deploying with Terraform. Reference: Technical specifications include relation endpoints, resource requirements, protocol support details, and Terraform module documentation. Explanation: Conceptual discussions address high availability architectures, security practices including GDPR compliance, and project architecture overview."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4179,7 +4179,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: The getting-started.md provides a step-by-step deployment exercise with specific commands and verification steps. How-to: Multiple how-to guides with task-oriented instructions exist (e.g., configure-backend-protocol.md, enable-ddos-protection.md). Reference: Technical specifications are present including relation-endpoints.md, resource-requirements.md, grpc-support.md, and terraform.md. Explanation: Conceptual discussion exists in security.md, high-availability.md, and project-architecture.md covering design rationale and architectural context."
+                  "reason": "Tutorial: getting-started.md provides a step-by-step guided deployment exercise with verification. How-to: Multiple files provide task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, integrate-with-non-charm-workload.md). Reference: Extensive technical documentation exists including relation-endpoints.md, resource-requirements.md, grpc-support.md, and spoe-auth-support.md describing interfaces, protocols, and configurations. Explanation: security.md and high-availability.md provide conceptual discussion building understanding of design choices and architectural concepts."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4397,7 +4397,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial: getting-started.md provides a learning-oriented guided exercise deploying Hockeypuck with step-by-step commands and a cleanup section. How-to: Multiple how-to guides with task-oriented instructions exist (backup-and-restore, manage-admin-keys, manage-gpg-keys, reconcile-between-two-keyservers, integrate-with-cos, upgrade). Reference: Multiple reference pages contain factual descriptions of interfaces, commands, and configuration (actions.md, configurations.md, integrations.md, metrics.md, ports.md, charm-architecture.md describes technical architecture with diagrams and OCI images). Explanation: security.md provides discussion building understanding of security risks, best practices, and design considerations; charm-architecture.md also contains explanatory content about the charm's design and event handling."
+                  "reason": "Tutorial: getting-started.md provides a learning-oriented guided exercise with step-by-step deployment instructions. How-to: Multiple how-to guides (backup-and-restore, integrate-with-cos, manage-admin-keys, manage-gpg-keys, reconcile, upgrade) provide task-oriented instructions for specific outcomes. Reference: Multiple reference pages contain factual descriptions (actions.md describes Juju actions, configurations.md lists config options, integrations.md documents relation endpoints with interfaces and example commands, ports.md lists exposed ports, metrics.md enumerates available metrics, charm-architecture.md describes technical implementation). Explanation: security.md provides discussion building understanding of security risks and mitigation strategies, with reasoning about why certain practices matter."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4697,7 +4697,7 @@
                 "diataxis_coverage_ai": {
                   "state": "measured",
                   "value": 4,
-                  "reason": "Tutorial (1 point): getting-started.md contains a complete learning-oriented guided exercise with prerequisites, step-by-step deployment commands, and verification steps. How-to (1 point): upgrade.md provides task-oriented instructions for upgrading three different charms with specific commands and verification steps. Reference (1 point): integrations.md describes relation endpoints with interface details and supported charms; actions.md, configurations.md, and charm-architecture.md provide factual technical information about the system. Explanation (1 point): modes.md discusses two operational modes with conceptual explanations of when to use each; security.md provides understanding of security considerations and best practices."
+                  "reason": "Tutorial (1): getting-started.md provides a complete learning-oriented walkthrough deploying the configurator with Squid proxy, including setup, deployment, testing, and cleanup. How-to (1): upgrade.md contains task-oriented instructions for upgrading the three charms with specific commands and verification steps. Reference (1): integrations.md describes the two relation endpoints with interface details, supported charms, and example commands; actions.md, configurations.md, and external_access.md link to external references but lack meaningful content themselves. Explanation (1): modes.md discusses the two operating modes (integrator vs pass-through) with conceptual explanations of when and why to use each; security.md provides understanding-oriented best practices with rationale."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4726,9 +4726,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial (1 point): getting-started.md contains a complete learning-oriented walkthrough deploying the configurator with Squid proxy, including setup, deployment steps, testing, and cleanup. How-to (1 point): upgrade.md provides task-oriented instructions for upgrading all three charms with specific commands and verification steps. Reference (1 point): integrations.md documents the two relation endpoints with interface details, supported charms, and example commands; actions.md, configurations.md, and external_access.md link to external references but contain minimal content themselves. Explanation (1 point): modes.md explains the two operational modes (integrator vs pass-through) with conceptual descriptions and examples; security.md discusses best practices and principles behind secure configuration choices."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4757,9 +4757,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial (1 point): getting-started.md contains a complete guided exercise with prerequisites, step-by-step deployment instructions, testing, and cleanup. How-to (1 point): upgrade.md provides task-oriented instructions for upgrading three different charms with specific commands and verification steps. Reference (1 point): integrations.md documents relation endpoints with interface details and supported charms; actions.md, configurations.md, and external_access.md link to reference material on CharmHub; charm-architecture.md describes technical facts about the workloadless charm. Explanation (1 point): modes.md explains two operating modes with conceptual differences between integrator and pass-through approaches; security.md discusses security considerations and best practices with reasoning."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -4789,9 +4789,9 @@
                   "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial (1pt): getting-started.md provides a complete learning-oriented walkthrough deploying and configuring the HTTP proxy configurator with prerequisites, step-by-step commands, and verification. How-to (1pt): upgrade.md contains task-oriented instructions for upgrading three different charms with specific commands and verification steps. Reference (1pt): integrations.md provides factual descriptions of relation endpoints with interface types and supported charms; actions.md and configurations.md link to external references but integrations.md has substantive content. Explanation (1pt): modes.md discusses two operating modes with conceptual explanations of when to use each; security.md explains security considerations and best practices with reasoning."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -5090,9 +5090,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: tutorial.md contains a complete step-by-step guided exercise deploying nginx-ingress-integrator with WordPress, including setup, deployment, testing, and configuration changes. How-to: Multiple guides provide task-oriented instructions (add-the-nginx-route-relation.md, enable-owasp-modsecurity.md, secure-an-ingress-with-tls.md, support-multiple-relations.md, upgrade.md). Reference: architecture.md provides detailed technical descriptions of charm structure, events, and components; integrations.md lists integration points. Explanation: security.md discusses security concepts and design choices; what-is-ingress.md explains ingress concepts and the charm's purpose."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -5284,9 +5284,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: docs/tutorial.md contains a complete guided exercise deploying Indico with all setup steps. How-to: Multiple how-to guides provide task-oriented instructions (configure-s3.md, configure-saml.md, install-plugins.md, etc.). Reference: Multiple reference pages contain factual technical information (actions.md, configurations.md, integrations.md, charm-architecture.md with architecture diagrams and container descriptions, plugins.md with plugin tables). Explanation: explanation/security.md provides conceptual discussion of security risks, authentication, and best practices building understanding of design choices."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -5531,9 +5531,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: getting-started.md contains a complete step-by-step guided exercise deploying jenkins-k8s, integrating agents, and accessing the UI. How-to: Multiple how-to guides provide task-oriented instructions (configure plugins, get admin password, backup/restore, integrate agents, upgrade, etc.). Reference: Multiple reference documents describe actions, configurations, integrations, external access requirements, and architecture with technical specifications. Explanation: ADR-001 discusses design rationale for agent ingress path handling; jcasc.md explains JCasC concepts and precedence rules; charm-architecture.md explains component relationships and design choices."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -5562,9 +5562,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 3,
-                  "reason": "Reference: Contains factual descriptions of actions, configurations, integrations, and detailed charm architecture including containers, OCI images, Juju events, and code structure. How-to: Includes task-oriented instructions for contributing (development setup, testing, building, deploying) and upgrading the charm with specific commands. Explanation: The charm architecture document discusses concepts like the relationship between Jenkins agents and controllers, container components, event handling, and design choices. Tutorial: Only contains a redirect link to external documentation with no actual tutorial content present."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -5593,9 +5593,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: getting-started.md references full Jenkins tutorial with hands-on deployment. How-to: configure-agent-node-label.md and upgrade.md provide task-oriented instructions for configuring labels and upgrading the charm. Reference: actions.md, configurations.md, and integrations.md contain factual descriptions of commands, configuration options, and integration interfaces. Explanation: workload.md discusses conceptual understanding of how the workload is managed and charm-architecture.md explains design choices and component relationships."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -5988,9 +5988,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: The basic-deployment.rst contains a step-by-step guided exercise for deploying the charm with prerequisites, deployment steps, and cleanup. How-to: Multiple task-oriented guides exist with actual content, including how-to-add-mail-users.rst (complete instructions for adding users via Juju secrets), back-up-restore.rst (detailed backup/restore procedures with Bacula integration), and failover.md (manual failover instructions). Reference: Multiple reference documents contain factual descriptions, including release-notes-0001.rst through 0007.rst documenting specific features, actions, configurations, and charm architecture details. Explanation: The changelog.rst provides substantive discussion of design choices and implementation details across multiple dated entries, explaining features like LUKS encryption support, TLS certificate integration, and HA architecture decisions."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -6019,9 +6019,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: The basic-deployment.rst contains a structured learning-oriented guided exercise with prerequisites, environment setup, deployment steps, and cleanup instructions. How-to: Multiple how-to guides with task-oriented instructions exist, including how-to-add-mail-users.rst (adding mail users via Juju secrets), back-up-restore.rst (backup and restore procedures), and failover.md (manual failover steps). Reference: Extensive reference material is present including release-notes (0001-0007) with factual descriptions of features, configurations, actions, relation endpoints, and the changelog documenting all changes with dates and descriptions. Explanation: The changelog entries provide discussion that builds understanding of design choices, such as the explanation of LUKS encryption implementation, TLS certificate integration rationale, and HA support design with SSH key exchange."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -6050,9 +6050,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: tutorial/basic-deployment.rst contains a step-by-step guided deployment exercise with environment setup, deployment steps, and cleanup. How-to: Multiple how-to guides with task-oriented instructions exist, including how-to-add-mail-users.rst (adding mail users via Juju secrets), back-up-restore.rst (backup/restore procedures), and failover.md (manual failover procedures). Reference: Multiple reference pages with factual descriptions exist, including release-notes-0001.rst through 0007.rst documenting specific features, actions, configurations, relation endpoints, and charm architecture details. Explanation: explanation/charm-design.rst and explanation/security.rst provide discussion building understanding of design choices and concepts, though they contain TODO placeholders indicating incomplete content, the structure and intent for explanatory material is present."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -6081,9 +6081,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: Actual step-by-step deployment content exists in tutorial/basic-deployment.rst with deployment instructions and status checking. How-to: Multiple how-to guides with concrete task instructions exist (back-up-restore.rst, failover.md, how-to-add-mail-users.rst) covering backup/restore procedures, failover steps, and user management with actual commands. Reference: Real reference content exists including release notes (release-notes-0001 through 0007) with feature descriptions, version tables, and changelog.rst with dated entries of actual changes. Explanation: failover.md contains conceptual discussion of active/passive architecture and design rationale for external routing management."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -6113,9 +6113,9 @@
                   "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: basic-deployment.rst contains a guided learning exercise with environment setup, deployment steps, and cleanup. How-to: Multiple task-oriented guides present (back-up-restore.rst, failover.md, how-to-add-mail-users.rst) with actual procedures for backup/restore, failover, and user management. Reference: Multiple reference documents contain factual descriptions including actions, configurations, relation-endpoints, juju-events, metrics, and detailed release notes (0001-0007) documenting actual changes like LUKS encryption, TLS certificates, HA support, and backup features. Explanation: charm-design.rst and security.rst provide discussion sections for understanding design choices and security concepts."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -6783,9 +6783,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial mode: getting-started.md provides complete step-by-step deployment guidance with verification steps. How-to mode: Multiple guides covering backup/restore, SMTP configuration, and horizontal scaling with specific commands. Reference mode: actions.md, configurations.md, integrations.md, and charm-architecture.md contain factual technical details about interfaces, commands, and system structure. Explanation mode: charm-architecture.md discusses design patterns (sidecar pattern, Pebble layers, container structure) and external-access.md explains federation concepts and connectivity requirements."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -7005,9 +7005,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 2,
-                  "reason": "Reference: charm-architecture.md contains factual descriptions of system components, Pebble layers, OCI images, container configurations, and integrations. How-to: upgrade.md provides task-oriented instructions for upgrading the charm. The changelog only tracks documentation changes without meaningful content. No tutorial (learning-oriented guided exercise) or explanation (conceptual discussion beyond factual description) content is present."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -7036,9 +7036,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: deploy-irc-bridge.md contains a complete learning-oriented walkthrough with step-by-step instructions for deploying and configuring IRC Bridge. How-to: troubleshooting.md and upgrade.md provide task-oriented solutions for specific problems (fixing Synapse event issues, upgrading). Reference: charm-architecture.md contains factual technical descriptions of system components, architecture diagrams, and code structure. Explanation: charm-architecture.md also includes conceptual discussion explaining why Snap is used and how the charm operates, while index.md explains the high-level integration overview building understanding of the design."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -7369,9 +7369,9 @@
                   "value": "2.0"
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: tutorial.rst provides a complete step-by-step guided exercise deploying Mattermost with PostgreSQL. How-to: Multiple guides present task-oriented instructions (back-up-restore.md, integrate-with-cos.md, manage-push-notifications.md, provide-certificate.md, upgrade.md). Reference: actions.md, configurations.md, integrations.md, metrics.md all contain factual descriptions of interfaces and technical details. Explanation: security.rst discusses concepts like encryption, authentication, and design choices with best practices; charm-architecture.rst explains the system design and architecture patterns."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -7520,9 +7520,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: getting-started.md provides a complete step-by-step guided deployment exercise with verification steps. How-to: Multiple guides cover specific tasks (configure-oidc.md, configure-scripts-reports.md, upgrade.md, migrate-to-26.04-and-valkey.md, upgrade-to-netbox-4.7.md, contribute.md). Reference: actions.md and integrations.md link to external reference pages, and charm-architecture.md provides factual technical descriptions of the charm's components, services, and architecture including PostgreSQL/Redis/S3 integrations, Pebble services, container details, and HA design. Explanation: charm-architecture.md also contains explanatory content discussing design choices (why paas-charm was used, why WhiteNoise for static assets, why HA design decisions were made, why certain services run on unit zero)."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -7655,9 +7655,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: tutorial.md contains a complete step-by-step guided exercise deploying nginx-ingress-integrator with WordPress, including setup, deployment, testing, and configuration changes. How-to: Multiple guides provide task-oriented instructions (add-the-nginx-route-relation.md, enable-owasp-modsecurity.md, secure-an-ingress-with-tls.md, support-multiple-relations.md, upgrade.md). Reference: architecture.md provides detailed technical descriptions of charm structure, events, and components; integrations.md lists integration points. Explanation: security.md discusses security concepts and design choices; what-is-ingress.md explains ingress concepts and the charm's purpose."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -7799,9 +7799,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: 'Deploy OpenCTI for the first time' provides a complete learning-oriented walkthrough from prerequisites through deployment to teardown. How-to: Multiple task-oriented guides cover account creation, backup/restore, observability integration, upgrade, migration, and redeployment. Reference: Extensive factual descriptions include Actions, Configurations, Integrations (with interface specifications), Observability metrics/alerts, and Charm architecture (with technical diagrams, container details, event handling). Explanation: Charm architecture document discusses design patterns (sidecar), explains architectural decisions, describes how components interact, and provides understanding of the deployment structure with Mermaid diagrams showing system relationships."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -7950,9 +7950,9 @@
                   "value": ""
                 },
                 "diataxis_coverage_ai": {
-                  "state": "measured",
-                  "value": 4,
-                  "reason": "Tutorial: getting-started.md contains a complete learning-oriented walkthrough deploying Penpot with all dependencies, creating a user, and logging in. How-to: Multiple guides provide task-oriented instructions (configure-s3.md, configure-smtp.md, configure-sso.md, integrate-with-cos.md, manage-users.md, upgrade.md, migrate-to-valkey.md). Reference: actions.md and configurations.md link to Charmhub specs; charm-architecture.md provides detailed technical descriptions of components, containers, integrations, events, and code structure with diagrams. Explanation: charm-architecture.md includes discussion of design choices (sidecar pattern, holistic charm approach, Rockcraft for OCI images) and builds understanding of how Penpot's architecture works within the Juju ecosystem."
+                  "state": "insufficient_data",
+                  "value": null,
+                  "reason": "AI documentation assessment is unavailable."
                 }
               },
               "excluded_from_parent_medal": false
@@ -8903,8 +8903,8 @@
             {
               "product_id": "github-runner-image-builder",
               "repo": "canonical/github-runner-image-builder-operator",
-              "medal": "gold",
-              "result": "gold",
+              "medal": "unrated",
+              "result": "below_minimum",
               "applicability": "scored",
               "metrics": {
                 "renovate_enabled": {
@@ -8913,11 +8913,11 @@
                 },
                 "branch_protection_required_checks": {
                   "state": "measured",
-                  "value": true
+                  "value": false
                 },
                 "signed_commits_required": {
                   "state": "measured",
-                  "value": true
+                  "value": false
                 }
               },
               "excluded_from_parent_medal": false
@@ -10424,7 +10424,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: tutorial.md contains a complete step-by-step guided deployment exercise with setup, verification, and teardown. How-to: Multiple how-to guides with task-oriented instructions exist (configure.md, upgrade.md, back-up-restore.md). Reference: Technical reference material is present including configurations.md, actions.md, integrations.md, and charm-architecture.md with factual descriptions of interfaces and architecture. Explanation: security.md and charm-architecture.md contain conceptual discussion explaining design choices, risks, and architectural rationale."
+              "reason": "Tutorial: tutorial.md provides a complete step-by-step guided deployment exercise with actual commands and verification steps. How-to: configure.md, upgrade.md, back-up-restore.md contain task-oriented instructions for specific operational outcomes. Reference: charm-architecture.md provides factual technical descriptions with diagrams of system components and design; integrations.md describes interface specifications; actions.md and configurations.md reference external technical specifications. Explanation: security.md discusses security concepts, risks, and design considerations to build understanding of threat models and operational constraints."
             }
           },
           "composition": null
@@ -10677,7 +10677,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: Meaningful step-by-step deployment guide in tutorial.md showing how to deploy Bacula server with S3 and PostgreSQL integration. How-to: Multiple task-oriented guides including integrating with backup-integrator, using Baculum web interface, and upgrading charms. Reference: Extensive factual documentation covering actions, configurations, integrations/relations, and architecture details for all three charms. Explanation: Security overview discussing Bacula security issues and protections with substantive technical content about encryption, TLS, and security configurations."
+              "reason": "Tutorial: Comprehensive step-by-step deployment guide in tutorial.md with working example deploying bacula-server, S3, PostgreSQL. How-to: Multiple task-oriented guides including using Baculum, integrating backup-integrator, and upgrading charms. Reference: Detailed technical specifications including actions, configurations, integrations, and architecture diagrams for all three charms. Explanation: Security overview discussing Bacula security issues and backup integrator considerations."
             }
           },
           "composition": null
@@ -10800,7 +10800,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: Contains a complete hands-on deployment guide walking through deploying bacula-server, integrating S3 and PostgreSQL, accessing Baculum UI with specific commands and verification steps. How-to: Multiple task-oriented guides including using Baculum web interface, integrating with backup-integrator, and upgrading charms. Reference: Extensive factual documentation of actions, configurations, integrations (relations), and architecture diagrams with technical specifications. Explanation: Security overview discussing Bacula security issues and design tradeoffs, plus conceptual overview of backup charm architecture and storage options."
+              "reason": "Tutorial: docs/tutorial.md contains a complete learning-oriented walkthrough deploying bacula-server with S3, PostgreSQL, creating credentials, and accessing Baculum. How-to: Multiple task-oriented guides exist including how-to/use-baculum.md (managing backups/restores), how-to/integrate-with-backup-integrator-charm.md (integration tasks), and how-to/upgrade.md (upgrade procedures). Reference: Extensive factual documentation covers actions, configurations, integrations (relations with interfaces and commands), and detailed architecture specifications for all three charms including component diagrams and event listings. Explanation: explanation/security.md provides conceptual discussion of security design choices and explanation/index.md frames conceptual understanding, while reference/architecture/index.md explains the Bacula architecture rationale and storage design decisions."
             }
           },
           "composition": null
@@ -10923,7 +10923,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, accessing Baculum, and cleanup. How-to: Multiple task-oriented guides including using Baculum web interface, integrating with backup-integrator, and upgrading charms. Reference: Comprehensive technical documentation including actions (links to Charmhub), configurations (links to Charmhub), integrations (detailed relation interfaces and examples), and architecture documents describing components, Juju events, and code structure. Explanation: Security overview discusses Bacula security issues and current protection limitations with substantive content."
+              "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, accessing Baculum, and cleanup. How-to: Multiple task-oriented guides for using Baculum, integrating with backup-integrator, and upgrading charms. Reference: Extensive factual descriptions of actions, configurations, integrations/relations, and detailed architecture documentation for all three charms. Explanation: Security overview discussing Bacula security issues and protections, providing conceptual understanding of security design choices."
             }
           },
           "composition": null
@@ -11053,7 +11053,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, including step-by-step commands and verification. How-to: Multiple task-oriented guides covering integration with backup-integrator, using Baculum interface, and upgrading charms. Reference: Extensive factual descriptions of actions, configurations, integrations/relations, and architecture for all three charms. Explanation: Discusses security concepts and design choices, including omitted protections and architectural rationale."
+              "reason": "Tutorial: Contains a complete guided exercise deploying bacula-server with S3 and PostgreSQL, accessing Baculum, with step-by-step commands and verification. How-to: Multiple task-oriented guides including integrating with backup-integrator, using Baculum for backup/restore, and upgrading charms. Reference: Extensive factual descriptions including actions, configurations, integrations (relations with interfaces and commands), and detailed architecture documentation for all three charms. Explanation: Security overview discussing Bacula security issues and protections, providing conceptual understanding of security design choices."
             }
           },
           "composition": null
@@ -11298,7 +11298,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial (1 point): getting-started.md provides a complete hands-on walkthrough with specific commands to deploy, configure, and test the Chrony charm. How-to (1 point): Multiple task-oriented guides exist including enable-nts.md, setup-time-sources.md, and upgrade.md with specific instructions for discrete tasks. Reference (1 point): charm-architecture.md provides factual technical information about the system architecture, components, ports, and code structure with diagrams. Explanation (1 point): The architecture document and NTS how-to include conceptual discussions explaining what NTS is, why it's needed, and how the charm operates rather than just procedural steps."
+              "reason": "Tutorial (1 point): getting-started.md provides a complete learning-oriented walkthrough deploying Chrony, configuring sources, using it as a time server, and enabling NTS with hands-on steps. How-to (1 point): Multiple task-oriented guides exist including setup-time-sources.md (configuring NTP/NTS sources), enable-nts.md (enabling NTS via integration or configuration), and upgrade.md (upgrading the charm). Reference (1 point): charm-architecture.md provides factual technical descriptions of the charm's architecture, components, how chrony runs via systemd, port 123/udp usage, and code structure overview. Explanation (0 points counted, but partial): charm-architecture.md contains some conceptual discussion about machine charms, metrics collection, and COS integration, though explanation content is limited compared to other modes. Total: 4 points as all four modes have meaningful content."
             }
           },
           "composition": null
@@ -11421,7 +11421,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: docs/tutorial.md contains a complete learning-oriented walkthrough deploying Chrony client charm with prerequisites, step-by-step commands, and configuration exercises. How-to: docs/how-to/integrate-with-cos.md and upgrade.md provide task-oriented instructions for specific operations (COS integration, upgrading). Reference: docs/reference/ contains factual descriptions including charm architecture diagram, metrics list, integrations with interfaces, configurations link, and Juju events. Explanation: docs/explanation/security.md discusses security concepts including risks and patch management, building conceptual understanding."
+              "reason": "Tutorial: docs/tutorial.md contains a complete learning-oriented walkthrough deploying the Chrony client charm with prerequisites, setup steps, deployment commands, and configuration. How-to: docs/how-to/integrate-with-cos.md provides task-oriented instructions for integrating with COS, including specific commands and prerequisites. Reference: Multiple files provide factual technical information - configurations.md lists configuration options, integrations.md describes interfaces, metrics.md lists all available metrics with descriptions, and charm-architecture.md documents the system architecture, components, and Juju lifecycle events. Explanation: docs/explanation/security.md discusses security concepts including risks, attack surface, and patch management strategy."
             }
           },
           "composition": null
@@ -11544,7 +11544,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 2,
-              "reason": "How-to (1 point): The upgrade.md file provides task-oriented instructions for upgrading the cloudflared charm with specific commands and verification steps. Reference (1 point): The upgrade documentation includes factual descriptions of commands (juju refresh, juju status) and their usage. No tutorial content providing a learning-oriented guided exercise is present. No explanation content discussing concepts or design choices is present. The changelog contains only metadata without substantive content."
+              "reason": "How-to: The upgrade.md file provides task-oriented instructions for upgrading the cloudflared charm with specific commands and verification steps. Reference: The upgrade.md contains factual descriptions of commands (juju refresh, juju status) with their usage. No tutorial (no learning-oriented guided exercise for beginners) or explanation (no conceptual discussion of design choices or why things work as they do) content is present. The changelog contains only metadata without meaningful content."
             }
           },
           "composition": null
@@ -11919,7 +11919,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: 'getting-started.md' provides a step-by-step guided deployment exercise with concrete commands and verification steps. How-to: Multiple task-oriented guides exist including 'cache-content-with-openstack-swift.md' (configuring Swift storage) and 'upgrade.md' (upgrading the charm). Reference: Extensive factual documentation covers actions, configurations, integrations (relation endpoints with interface details), charm architecture (containers, events, code structure), and external access requirements. Explanation: 'security.md' provides conceptual discussion of machine-in-the-middle attacks and caching sensitive data risks with good practices, building understanding of security design choices."
+              "reason": "Tutorial: getting-started.md contains a step-by-step guided exercise deploying the charm and integrating it with backend and ingress. How-to: Multiple task-oriented guides present (cache-content-with-openstack-swift.md shows how to configure Swift caching, upgrade.md shows how to upgrade the charm). Reference: Multiple reference documents exist with factual descriptions (actions.md links to action reference, configurations.md links to configuration reference, integrations.md describes relation endpoints with interfaces and commands, charm-architecture.md describes containers and technical architecture, external-access.md describes configuration requirements). Explanation: security.md discusses security concepts including machine-in-the-middle attacks and caching sensitive data with rationale and good practices."
             }
           },
           "composition": null
@@ -12042,7 +12042,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: deploy-with-ingress-configurator-and-haproxy.md provides a complete step-by-step guided exercise deploying Content Cache with ingress, including commands and expected outcomes. How-to: Multiple guides with task-oriented instructions (enable-cos.md shows integrating Grafana Agent, enable-https.md shows connecting to HTTPS backends, hash-client-ip-addresses-in-logs.md shows enabling IP hashing, upgrade.md shows refresh command). Reference: components.md describes the charms and their relations, deployment-architecture.md documents required components and supported relations with tables. Explanation: caching-behavior.md discusses cache miss/hit flow and eviction mechanisms, charm-design.md explains port allocation and storage decisions, security.md discusses TLS and authentication design choices. All four modes contain substantial actual content beyond headings."
+              "reason": "Tutorial: deploy-with-ingress-configurator-and-haproxy.md provides a complete step-by-step guided exercise deploying content-cache with ingress-configurator and haproxy, including setup verification steps. How-to: Multiple guides with task-oriented instructions including enable-https.md (connecting to HTTPS backends with certificate setup), hash-client-ip-addresses-in-logs.md (configuring IP hashing), enable-cos.md (COS integration), and upgrade.md (refresh command). Reference: components.md describes the charms and their relations, deployment-architecture.md details supported relations and use cases with technical specifics. Explanation: caching-behavior.md discusses cache miss/hit flow and eviction mechanisms, charm-design.md explains port allocation and storage decisions, security.md covers TLS and authentication design choices."
             }
           },
           "composition": null
@@ -12165,7 +12165,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: deploy-with-ingress-configurator-and-haproxy.md provides a complete step-by-step guided exercise deploying content-cache with ingress components (1 point). How-to: Multiple guides with task-oriented instructions including enable-https.md (connecting to HTTPS backends), enable-cos.md (enabling observability), hash-client-ip-addresses-in-logs.md (configuring IP hashing), and upgrade.md (upgrading the charm) (1 point). Reference: components.md describes the charms in the project, deployment-architecture.md documents relations and integration patterns, and the changelog lists configuration options and relations throughout (1 point). Explanation: caching-behavior.md discusses cache miss/hit flow and expiry mechanisms, charm-design.md explains design decisions around static-only caching and port allocation, and security.md covers TLS, authentication, and security trade-offs (1 point)."
+              "reason": "Tutorial: The 'Deploy with ingress-configurator and haproxy' tutorial provides a complete step-by-step guided exercise with commands and verification steps. How-to: Multiple how-to guides cover specific tasks (enable COS, enable HTTPS, hash client IPs, upgrade). Reference: Components page describes charms and their interfaces; deployment-architecture describes relations, endpoints, and integration requirements; caching-behavior and charm-design explain technical details like nginx directives, port allocation, and cache storage paths. Explanation: Security, caching-behavior, and charm-design pages discuss concepts, design rationales, and trade-offs without being step-by-step instructions."
             }
           },
           "composition": null
@@ -12288,7 +12288,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 3,
-              "reason": "Tutorial (1 point): getting-started.md provides a learning-oriented walkthrough deploying the charm with setup instructions and integration steps. How-to (1 point): manage-users.md and upgrade.md contain task-oriented instructions for specific operations like creating users, listing users, removing users, configuring authentication type, and upgrading the charm. Reference (0 points): No technical reference documentation of APIs, configuration options, or command interfaces is present. Explanation (1 point): The index.md provides conceptual discussion explaining what the charm does, its relationship to Squid, the subordinate charm concept, and the authentication use case it addresses."
+              "reason": "Tutorial (1 point): getting-started.md provides a complete learning-oriented walkthrough from setup through deployment and integration. How-to (1 point): manage-users.md and upgrade.md contain task-oriented instructions for specific outcomes like creating users, removing users, and upgrading the charm. Reference (0 points): No factual interface/command/configuration documentation is present; the docs show usage examples but not systematic reference material. Explanation (1 point): index.md contains conceptual discussion explaining what the charm is, how it relates to Squid, the subordinate charm relationship, and the forward proxy use case context."
             }
           },
           "composition": null
@@ -12409,7 +12409,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: docs/tutorial.md contains a complete guided exercise deploying Discourse with step-by-step instructions, prerequisites, and validation steps. How-to: Multiple how-to guides provide task-oriented instructions (configure-hostname.md, configure-s3.md, configure-smtp.md, configure-saml.md, backup-and-restore.md, upgrade.md, access-the-rails-console.md). Reference: Extensive reference material covers actions, configurations, integrations, plugins, charm architecture, versioning, and external access requirements. Explanation: docs/explanation/security.md provides conceptual discussion of security risks, DOS attacks, CORS policies, and best practices for understanding design choices."
+              "reason": "Tutorial: docs/tutorial.md contains a complete step-by-step guided deployment exercise with prerequisites, setup steps, and cleanup. How-to: Multiple how-to guides with task-oriented instructions exist (configure-hostname.md, configure-s3.md, configure-smtp.md, configure-saml.md, backup-and-restore.md, upgrade.md, access-the-rails-console.md). Reference: Extensive reference material including actions.md, configurations.md, integrations.md, plugins.md, versioning.md, charm-architecture.md with technical specifications and interface descriptions. Explanation: docs/explanation/security.md provides conceptual discussion on security risks, best practices, and design rationale around DOS attacks, encryption, CORS policies, etc."
             }
           },
           "composition": null
@@ -12529,9 +12529,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Two complete step-by-step guided exercises present - 'simple-deployment.md' teaches deploying bind and dns-integrator, while 'secondary-and-resolver.md' teaches adding secondary servers. How-to: 'upgrade.rst' provides task-oriented instructions for upgrading charms. Reference: Multiple pages contain factual descriptions - 'components.md' lists all charms and snaps, 'bind-charm-architecture.md' and 'dns-policy-charm-architecture.md' describe internal charm structure with module details, and 'project-architecture.md' shows deployment patterns with integration points. Explanation: 'project-overview.md' discusses design decisions like the dns_record interface, conflict handling philosophy, and hidden primary architecture; 'security.md' explains security considerations and best practices. All four modes have meaningful actual content beyond just headings."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -12651,9 +12651,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Two complete step-by-step guided exercises present - 'simple-deployment.md' teaches deploying bind and dns-integrator with hands-on queries, and 'secondary-and-resolver.md' extends this by deploying secondary DNS and resolver with verification steps. How-to: 'upgrade.rst' provides task-oriented instructions for upgrading charms. Reference: Multiple files contain factual descriptions - 'components.md' lists all charms and snaps, 'bind-charm-architecture.md' and 'dns-policy-charm-architecture.md' describe internal module structures with diagrams, and 'project-architecture.md' documents the integration patterns. Explanation: 'project-overview.md' discusses design choices around the dns_record interface, merge handling, and policy layers; 'security.md' explains security concepts and configurations. All four modes have substantial actual content."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -12773,9 +12773,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Contains two detailed, learning-oriented guided exercises (simple-deployment.md and secondary-and-resolver.md) that walk users through deploying DNS charms step-by-step. How-to: Contains task-oriented instructions for upgrading charms (upgrade.rst) and contributing to documentation (contribute.rst). Reference: Contains factual descriptions of components (components.md), project architecture (project-architecture.md), bind charm architecture (bind-charm-architecture.md), and DNS policy charm architecture (dns-policy-charm-architecture.md) with diagrams and technical details. Explanation: Contains conceptual discussion in project-overview.md (covering dns_record interface, conflict handling, policy layer design) and security.md (discussing security considerations and best practices)."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -12896,9 +12896,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Two complete step-by-step guided exercises with setup, deployment steps, and verification (simple-deployment.md and secondary-and-resolver.md). How-to: Task-oriented instructions for upgrading charms (upgrade.rst) and contributing (contribute.rst). Reference: Factual descriptions of components, architecture diagrams with module descriptions for bind and dns-policy charms, and project architecture details (components.md, bind-charm-architecture.md, dns-policy-charm-architecture.md, project-architecture.md). Explanation: Conceptual discussion of dns_record interface design, request merging philosophy, policy layer rationale, and security considerations (project-overview.md, security.md)."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -13018,9 +13018,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Two complete step-by-step tutorials guide users through deploying DNS servers with actual commands and verification steps. How-to: Upgrade guide provides task-oriented instructions for refreshing charms. Reference: Multiple pages document components, architecture diagrams, and technical module descriptions. Explanation: Multiple pages discuss concepts including project overview, dns_record interface design, request merging, policy layer, and security considerations."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -13148,9 +13148,9 @@
               "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Two complete step-by-step guided exercises ('simple-deployment.md' and 'secondary-and-resolver.md') walk users through deploying DNS servers with actual commands and verification steps. How-to: 'upgrade.rst' provides task-oriented instructions for upgrading charms with concrete commands. Reference: Multiple documents ('components.md', 'bind-charm-architecture.md', 'dns-policy-charm-architecture.md', 'project-architecture.md') contain factual descriptions of system architecture, components, modules, and their interactions with diagrams. Explanation: 'project-overview.md' and 'security.md' provide conceptual discussion of design choices (dns_record interface design, conflict handling philosophy, hidden primary architecture) and security considerations without being task-oriented instructions."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -13278,9 +13278,9 @@
               "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Two complete step-by-step guided exercises with setup, deployment, verification steps (simple-deployment.md and secondary-and-resolver.md). How-to: Task-oriented upgrade instructions with concrete commands across multiple charms (upgrade.rst). Reference: Extensive factual descriptions including component list, architecture diagrams with module relationships for bind and dns-policy charms, project architecture with integration details (components.md, bind-charm-architecture.md, dns-policy-charm-architecture.md, project-architecture.md). Explanation: Conceptual discussion covering dns_record interface design, request handling philosophy, conflict resolution approach, policy layer rationale, security considerations (project-overview.md, security.md)."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -13402,7 +13402,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: Contains three full guided exercises with concrete steps (deploy-falco, deploy-falcosidekick, end-to-end). How-to: Multiple task-oriented guides for configuring repositories, TLS, COS integration, troubleshooting, and upgrades. Reference: Extensive factual descriptions including actions, configurations, integrations, architecture diagrams, and metrics. Explanation: Two discussion documents on charm design patterns and security model with risks and data handling."
+              "reason": "Tutorial: Multiple complete learning-oriented guided exercises (getting-started.md, deploy-falcosidekick.md, end-to-end-deployment.md) walk users through deploying Falco and Falcosidekick step by step. How-to: Task-oriented instructions cover configuring custom repositories, OCI rules, TLS/ingress, integrating with COS, troubleshooting, and upgrading. Reference: Factual descriptions include actions, configurations, integrations (with interface details, supported charms, examples), architecture diagrams, and metrics endpoints. Explanation: Discussions build understanding of charm design patterns (architecture, module responsibilities, configuration flow) and security model (risks, data handling, trust boundaries)."
             }
           },
           "composition": null
@@ -13523,7 +13523,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: Contains three complete guided exercises with concrete steps and verification (deploy-falco, deploy-falcosidekick, end-to-end-deployment). How-to: Multiple task-oriented guides for configuring repositories, TLS, COS integration, troubleshooting, and upgrading. Reference: Technical details including actions, configurations, integrations, architecture diagrams, and metrics endpoints. Explanation: Discusses charm design patterns, security model, trust boundaries, risks, and data handling. All four modes have substantial content beyond headings."
+              "reason": "Tutorial: Contains three detailed learning-oriented guided exercises (deploy-falco, deploy-falcosidekick, end-to-end-deployment) with step-by-step instructions for learners. How-to: Multiple task-oriented guides present for specific outcomes (configure-custom-repository, configure-custom-rules-oci, configure-tls-ingress, integrate-with-cos, troubleshoot, upgrade). Reference: Extensive factual technical content covering actions, configurations, integrations, architecture diagrams with sequence/flow charts, and metrics endpoints. Explanation: Discussion building understanding through charm-design (design patterns, architecture decisions) and security (threat model, data handling, risks)."
             }
           },
           "composition": null
@@ -13644,7 +13644,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: getting-started.md contains a step-by-step guided exercise for deploying Gateway API integrator with Flask. How-to: Multiple guides provide task-oriented instructions (configure-external-hostname.md, configure-hsts.md, enforce-https.md, provide-certificate.md, etc.). Reference: charm-architecture.md describes components, events, and interfaces; deployment-architecture.md describes system architecture; actions.md references action documentation. Explanation: security-overview.md discusses security concepts; workflow.md explains charm behavior; design.md covers design choices."
+              "reason": "Tutorial: 'getting-started.md' provides step-by-step deployment instructions with prerequisites and verification steps. How-to: Multiple how-to guides cover specific tasks like selecting gateway class, configuring hostname, providing certificates, enforcing HTTPS, configuring HSTS, and getting endpoints. Reference: 'actions.md', 'charm-architecture.md', and 'deployment-architecture.md' provide technical specifications, component descriptions, OCI images, Juju events, and architecture diagrams. Explanation: 'workflow.md', 'design.md', and 'security-overview.md' discuss charm behavior, design principles, security considerations, and conceptual understanding."
             }
           },
           "composition": null
@@ -13765,7 +13765,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: deploy-and-verify-on-kubernetes.rst provides a complete learning-oriented walkthrough deploying gopkg-k8s, verifying it, and fetching a module. How-to: Multiple task-oriented guides exist (configure-ingress.rst, configure-hostname-and-check-go-import.rst, integrate-with-cos.rst, upgrade-the-charm.rst, troubleshoot-deployment.rst). Reference: charm-configuration.rst describes the hostname option; integrations.rst documents endpoints, metrics, logs, and alert rules; platforms-and-prerequisites.rst lists supported architectures and required tooling. Explanation: gopkg-service.rst explains what gopkg.in does and why it matters; ingress.rst discusses how request routing works. All four modes contain substantial actual content."
+              "reason": "Tutorial: deploy-and-verify-on-kubernetes.rst provides a complete learning-oriented walkthrough from prerequisites through deployment, verification, and cleanup. How-to: Multiple task-oriented guides exist (configure-ingress.rst, configure-hostname-and-check-go-import.rst, integrate-with-cos.rst, upgrade-the-charm.rst, troubleshoot-deployment.rst) with actual procedures. Reference: charm-configuration.rst documents the hostname option and its mapping; integrations.rst describes endpoints, metrics, logs, and alert rules; platforms-and-prerequisites.rst lists supported architectures and required tools. Explanation: gopkg-service.rst explains what gopkg.in does and why it exists; ingress.rst discusses how request routing works and design choices around TLS termination and hostname settings."
             }
           },
           "composition": null
@@ -13887,7 +13887,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: getting-started.md contains a step-by-step guided deployment exercise with commands and verification steps. How-to: Multiple guides provide task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, deploy-with-terraform.md). Reference: Technical specifications exist for relation endpoints, protocols (FTP, gRPC, HTTP/2), resource requirements, and Terraform module parameters. Explanation: Dedicated pages discuss high availability architectures, security practices/threat models, and project architecture concepts."
+              "reason": "Tutorial: getting-started.md contains a step-by-step guided deployment exercise with commands and verification steps. How-to: Multiple guides provide task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, integrate-with-non-charm-workload.md). Reference: Extensive factual documentation exists covering relation endpoints, resource requirements, protocols (FTP, gRPC, HTTP/2), Terraform module specifications, and changelog entries. Explanation: Multiple conceptual discussions present, including security practices with threat analysis, high-availability architecture patterns, and project architecture overview."
             }
           },
           "composition": null
@@ -14009,7 +14009,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: getting-started.md contains a complete step-by-step guided deployment exercise with requirements, deployment commands, and verification steps. How-to: Multiple task-oriented guides exist (upgrade.md, integrate-non-charm-workload.md, integrate-tcp-non-charm-workload.md, add-features-to-ingress-requirer.md, loadbalancing-grpc.md, route-multiple-workloads.md) with specific procedural instructions. Reference: Technical interface documentation exists (cache-config.md, gateway-route.md) describing databag fields, relation schemas, and configuration parameters. Explanation: Conceptual discussion material exists (modes-of-operation.md, gateway-route.md, haproxy-route-tcp.md) explaining architecture, design choices, how components work, and constraints."
+              "reason": "Tutorial: getting-started.md contains a complete step-by-step guided exercise deploying ingress-configurator with Gateway API, including setup, deployment, configuration, and verification steps. How-to: Multiple task-oriented guides present, including upgrade.md, haproxy integration guides (integrate-non-charm-workload.md, integrate-tcp-non-charm-workload.md, add-features-to-ingress-requirer.md, loadbalancing-grpc.md), and gateway-api guides (add-features-to-ingress-requirer.md, route-multiple-workloads.md). Reference: gateway-route.md and cache-config.md provide factual descriptions of relation interfaces including databag fields and their meanings. Explanation: modes-of-operation.md, gateway-route.md, and haproxy-route-tcp.md contain conceptual discussion explaining architecture, design choices, constraints, and how components work together."
             }
           },
           "composition": null
@@ -14131,7 +14131,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: getting-started.md contains a step-by-step guided deployment exercise with commands and verification steps. How-to: Multiple guides with task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, integrate-with-non-charm-workload.md). Reference: relation-endpoints.md lists interfaces and supported charms; resource-requirements.md specifies CPU/memory/disk; spoe-auth-support.md and ftp-support.md describe technical specifications and limitations. Explanation: high-availability.md and security.md discuss concepts, design choices, and understanding of HA configurations and security practices."
+              "reason": "Tutorial: The getting-started guide walks through deploying HAProxy with backend integration and TLS configuration. How-to: Multiple guides cover specific tasks like configuring backends, enabling DDoS protection, and deploying with Terraform. Reference: Technical specifications include relation endpoints, resource requirements, protocol support details, and Terraform module documentation. Explanation: Conceptual discussions address high availability architectures, security practices including GDPR compliance, and project architecture overview."
             }
           },
           "composition": null
@@ -14261,7 +14261,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: The getting-started.md provides a step-by-step deployment exercise with specific commands and verification steps. How-to: Multiple how-to guides with task-oriented instructions exist (e.g., configure-backend-protocol.md, enable-ddos-protection.md). Reference: Technical specifications are present including relation-endpoints.md, resource-requirements.md, grpc-support.md, and terraform.md. Explanation: Conceptual discussion exists in security.md, high-availability.md, and project-architecture.md covering design rationale and architectural context."
+              "reason": "Tutorial: getting-started.md provides a step-by-step guided deployment exercise with verification. How-to: Multiple files provide task-oriented instructions (e.g., configure-backend-protocol.md, enable-ddos-protection.md, integrate-with-non-charm-workload.md). Reference: Extensive technical documentation exists including relation-endpoints.md, resource-requirements.md, grpc-support.md, and spoe-auth-support.md describing interfaces, protocols, and configurations. Explanation: security.md and high-availability.md provide conceptual discussion building understanding of design choices and architectural concepts."
             }
           },
           "composition": null
@@ -14383,7 +14383,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial: getting-started.md provides a learning-oriented guided exercise deploying Hockeypuck with step-by-step commands and a cleanup section. How-to: Multiple how-to guides with task-oriented instructions exist (backup-and-restore, manage-admin-keys, manage-gpg-keys, reconcile-between-two-keyservers, integrate-with-cos, upgrade). Reference: Multiple reference pages contain factual descriptions of interfaces, commands, and configuration (actions.md, configurations.md, integrations.md, metrics.md, ports.md, charm-architecture.md describes technical architecture with diagrams and OCI images). Explanation: security.md provides discussion building understanding of security risks, best practices, and design considerations; charm-architecture.md also contains explanatory content about the charm's design and event handling."
+              "reason": "Tutorial: getting-started.md provides a learning-oriented guided exercise with step-by-step deployment instructions. How-to: Multiple how-to guides (backup-and-restore, integrate-with-cos, manage-admin-keys, manage-gpg-keys, reconcile, upgrade) provide task-oriented instructions for specific outcomes. Reference: Multiple reference pages contain factual descriptions (actions.md describes Juju actions, configurations.md lists config options, integrations.md documents relation endpoints with interfaces and example commands, ports.md lists exposed ports, metrics.md enumerates available metrics, charm-architecture.md describes technical implementation). Explanation: security.md provides discussion building understanding of security risks and mitigation strategies, with reasoning about why certain practices matter."
             }
           },
           "composition": null
@@ -14505,7 +14505,7 @@
             "diataxis_coverage_ai": {
               "state": "measured",
               "value": 4,
-              "reason": "Tutorial (1 point): getting-started.md contains a complete learning-oriented guided exercise with prerequisites, step-by-step deployment commands, and verification steps. How-to (1 point): upgrade.md provides task-oriented instructions for upgrading three different charms with specific commands and verification steps. Reference (1 point): integrations.md describes relation endpoints with interface details and supported charms; actions.md, configurations.md, and charm-architecture.md provide factual technical information about the system. Explanation (1 point): modes.md discusses two operational modes with conceptual explanations of when to use each; security.md provides understanding of security considerations and best practices."
+              "reason": "Tutorial (1): getting-started.md provides a complete learning-oriented walkthrough deploying the configurator with Squid proxy, including setup, deployment, testing, and cleanup. How-to (1): upgrade.md contains task-oriented instructions for upgrading the three charms with specific commands and verification steps. Reference (1): integrations.md describes the two relation endpoints with interface details, supported charms, and example commands; actions.md, configurations.md, and external_access.md link to external references but lack meaningful content themselves. Explanation (1): modes.md discusses the two operating modes (integrator vs pass-through) with conceptual explanations of when and why to use each; security.md provides understanding-oriented best practices with rationale."
             }
           },
           "composition": null
@@ -14625,9 +14625,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial (1 point): getting-started.md contains a complete learning-oriented walkthrough deploying the configurator with Squid proxy, including setup, deployment steps, testing, and cleanup. How-to (1 point): upgrade.md provides task-oriented instructions for upgrading all three charms with specific commands and verification steps. Reference (1 point): integrations.md documents the two relation endpoints with interface details, supported charms, and example commands; actions.md, configurations.md, and external_access.md link to external references but contain minimal content themselves. Explanation (1 point): modes.md explains the two operational modes (integrator vs pass-through) with conceptual descriptions and examples; security.md discusses best practices and principles behind secure configuration choices."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -14747,9 +14747,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial (1 point): getting-started.md contains a complete guided exercise with prerequisites, step-by-step deployment instructions, testing, and cleanup. How-to (1 point): upgrade.md provides task-oriented instructions for upgrading three different charms with specific commands and verification steps. Reference (1 point): integrations.md documents relation endpoints with interface details and supported charms; actions.md, configurations.md, and external_access.md link to reference material on CharmHub; charm-architecture.md describes technical facts about the workloadless charm. Explanation (1 point): modes.md explains two operating modes with conceptual differences between integrator and pass-through approaches; security.md discusses security considerations and best practices with reasoning."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -14877,9 +14877,9 @@
               "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial (1pt): getting-started.md provides a complete learning-oriented walkthrough deploying and configuring the HTTP proxy configurator with prerequisites, step-by-step commands, and verification. How-to (1pt): upgrade.md contains task-oriented instructions for upgrading three different charms with specific commands and verification steps. Reference (1pt): integrations.md provides factual descriptions of relation endpoints with interface types and supported charms; actions.md and configurations.md link to external references but integrations.md has substantive content. Explanation (1pt): modes.md discusses two operating modes with conceptual explanations of when to use each; security.md explains security considerations and best practices with reasoning."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15120,9 +15120,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: docs/tutorial.md contains a complete guided exercise deploying Indico with all setup steps. How-to: Multiple how-to guides provide task-oriented instructions (configure-s3.md, configure-saml.md, install-plugins.md, etc.). Reference: Multiple reference pages contain factual technical information (actions.md, configurations.md, integrations.md, charm-architecture.md with architecture diagrams and container descriptions, plugins.md with plugin tables). Explanation: explanation/security.md provides conceptual discussion of security risks, authentication, and best practices building understanding of design choices."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15242,9 +15242,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: getting-started.md contains a complete step-by-step guided exercise deploying jenkins-k8s, integrating agents, and accessing the UI. How-to: Multiple how-to guides provide task-oriented instructions (configure plugins, get admin password, backup/restore, integrate agents, upgrade, etc.). Reference: Multiple reference documents describe actions, configurations, integrations, external access requirements, and architecture with technical specifications. Explanation: ADR-001 discusses design rationale for agent ingress path handling; jcasc.md explains JCasC concepts and precedence rules; charm-architecture.md explains component relationships and design choices."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15364,9 +15364,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 3,
-              "reason": "Reference: Contains factual descriptions of actions, configurations, integrations, and detailed charm architecture including containers, OCI images, Juju events, and code structure. How-to: Includes task-oriented instructions for contributing (development setup, testing, building, deploying) and upgrading the charm with specific commands. Explanation: The charm architecture document discusses concepts like the relationship between Jenkins agents and controllers, container components, event handling, and design choices. Tutorial: Only contains a redirect link to external documentation with no actual tutorial content present."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15487,9 +15487,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: getting-started.md references full Jenkins tutorial with hands-on deployment. How-to: configure-agent-node-label.md and upgrade.md provide task-oriented instructions for configuring labels and upgrading the charm. Reference: actions.md, configurations.md, and integrations.md contain factual descriptions of commands, configuration options, and integration interfaces. Explanation: workload.md discusses conceptual understanding of how the workload is managed and charm-architecture.md explains design choices and component relationships."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15610,9 +15610,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: The basic-deployment.rst contains a step-by-step guided exercise for deploying the charm with prerequisites, deployment steps, and cleanup. How-to: Multiple task-oriented guides exist with actual content, including how-to-add-mail-users.rst (complete instructions for adding users via Juju secrets), back-up-restore.rst (detailed backup/restore procedures with Bacula integration), and failover.md (manual failover instructions). Reference: Multiple reference documents contain factual descriptions, including release-notes-0001.rst through 0007.rst documenting specific features, actions, configurations, and charm architecture details. Explanation: The changelog.rst provides substantive discussion of design choices and implementation details across multiple dated entries, explaining features like LUKS encryption support, TLS certificate integration, and HA architecture decisions."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15733,9 +15733,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: The basic-deployment.rst contains a structured learning-oriented guided exercise with prerequisites, environment setup, deployment steps, and cleanup instructions. How-to: Multiple how-to guides with task-oriented instructions exist, including how-to-add-mail-users.rst (adding mail users via Juju secrets), back-up-restore.rst (backup and restore procedures), and failover.md (manual failover steps). Reference: Extensive reference material is present including release-notes (0001-0007) with factual descriptions of features, configurations, actions, relation endpoints, and the changelog documenting all changes with dates and descriptions. Explanation: The changelog entries provide discussion that builds understanding of design choices, such as the explanation of LUKS encryption implementation, TLS certificate integration rationale, and HA support design with SSH key exchange."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15856,9 +15856,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: tutorial/basic-deployment.rst contains a step-by-step guided deployment exercise with environment setup, deployment steps, and cleanup. How-to: Multiple how-to guides with task-oriented instructions exist, including how-to-add-mail-users.rst (adding mail users via Juju secrets), back-up-restore.rst (backup/restore procedures), and failover.md (manual failover procedures). Reference: Multiple reference pages with factual descriptions exist, including release-notes-0001.rst through 0007.rst documenting specific features, actions, configurations, relation endpoints, and charm architecture details. Explanation: explanation/charm-design.rst and explanation/security.rst provide discussion building understanding of design choices and concepts, though they contain TODO placeholders indicating incomplete content, the structure and intent for explanatory material is present."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -15979,9 +15979,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: Actual step-by-step deployment content exists in tutorial/basic-deployment.rst with deployment instructions and status checking. How-to: Multiple how-to guides with concrete task instructions exist (back-up-restore.rst, failover.md, how-to-add-mail-users.rst) covering backup/restore procedures, failover steps, and user management with actual commands. Reference: Real reference content exists including release notes (release-notes-0001 through 0007) with feature descriptions, version tables, and changelog.rst with dated entries of actual changes. Explanation: failover.md contains conceptual discussion of active/passive architecture and design rationale for external routing management."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -16109,9 +16109,9 @@
               "reason": "Snap-only repositories are exempt from Sphinx Stack adoption."
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: basic-deployment.rst contains a guided learning exercise with environment setup, deployment steps, and cleanup. How-to: Multiple task-oriented guides present (back-up-restore.rst, failover.md, how-to-add-mail-users.rst) with actual procedures for backup/restore, failover, and user management. Reference: Multiple reference documents contain factual descriptions including actions, configurations, relation-endpoints, juju-events, metrics, and detailed release notes (0001-0007) documenting actual changes like LUKS encryption, TLS certificates, HA support, and backup features. Explanation: charm-design.rst and security.rst provide discussion sections for understanding design choices and security concepts."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -16231,9 +16231,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial mode: getting-started.md provides complete step-by-step deployment guidance with verification steps. How-to mode: Multiple guides covering backup/restore, SMTP configuration, and horizontal scaling with specific commands. Reference mode: actions.md, configurations.md, integrations.md, and charm-architecture.md contain factual technical details about interfaces, commands, and system structure. Explanation mode: charm-architecture.md discusses design patterns (sidecar pattern, Pebble layers, container structure) and external-access.md explains federation concepts and connectivity requirements."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17003,9 +17003,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 2,
-              "reason": "Reference: charm-architecture.md contains factual descriptions of system components, Pebble layers, OCI images, container configurations, and integrations. How-to: upgrade.md provides task-oriented instructions for upgrading the charm. The changelog only tracks documentation changes without meaningful content. No tutorial (learning-oriented guided exercise) or explanation (conceptual discussion beyond factual description) content is present."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17126,9 +17126,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: deploy-irc-bridge.md contains a complete learning-oriented walkthrough with step-by-step instructions for deploying and configuring IRC Bridge. How-to: troubleshooting.md and upgrade.md provide task-oriented solutions for specific problems (fixing Synapse event issues, upgrading). Reference: charm-architecture.md contains factual technical descriptions of system components, architecture diagrams, and code structure. Explanation: charm-architecture.md also includes conceptual discussion explaining why Snap is used and how the charm operates, while index.md explains the high-level integration overview building understanding of the design."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17248,9 +17248,9 @@
               "value": "2.0"
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: tutorial.rst provides a complete step-by-step guided exercise deploying Mattermost with PostgreSQL. How-to: Multiple guides present task-oriented instructions (back-up-restore.md, integrate-with-cos.md, manage-push-notifications.md, provide-certificate.md, upgrade.md). Reference: actions.md, configurations.md, integrations.md, metrics.md all contain factual descriptions of interfaces and technical details. Explanation: security.rst discusses concepts like encryption, authentication, and design choices with best practices; charm-architecture.rst explains the system design and architecture patterns."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17369,9 +17369,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: getting-started.md provides a complete step-by-step guided deployment exercise with verification steps. How-to: Multiple guides cover specific tasks (configure-oidc.md, configure-scripts-reports.md, upgrade.md, migrate-to-26.04-and-valkey.md, upgrade-to-netbox-4.7.md, contribute.md). Reference: actions.md and integrations.md link to external reference pages, and charm-architecture.md provides factual technical descriptions of the charm's components, services, and architecture including PostgreSQL/Redis/S3 integrations, Pebble services, container details, and HA design. Explanation: charm-architecture.md also contains explanatory content discussing design choices (why paas-charm was used, why WhiteNoise for static assets, why HA design decisions were made, why certain services run on unit zero)."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17490,9 +17490,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: 'Deploy OpenCTI for the first time' provides a complete learning-oriented walkthrough from prerequisites through deployment to teardown. How-to: Multiple task-oriented guides cover account creation, backup/restore, observability integration, upgrade, migration, and redeployment. Reference: Extensive factual descriptions include Actions, Configurations, Integrations (with interface specifications), Observability metrics/alerts, and Charm architecture (with technical diagrams, container details, event handling). Explanation: Charm architecture document discusses design patterns (sidecar), explains architectural decisions, describes how components interact, and provides understanding of the deployment structure with Mermaid diagrams showing system relationships."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17611,9 +17611,9 @@
               "value": ""
             },
             "diataxis_coverage_ai": {
-              "state": "measured",
-              "value": 4,
-              "reason": "Tutorial: getting-started.md contains a complete learning-oriented walkthrough deploying Penpot with all dependencies, creating a user, and logging in. How-to: Multiple guides provide task-oriented instructions (configure-s3.md, configure-smtp.md, configure-sso.md, integrate-with-cos.md, manage-users.md, upgrade.md, migrate-to-valkey.md). Reference: actions.md and configurations.md link to Charmhub specs; charm-architecture.md provides detailed technical descriptions of components, containers, integrations, events, and code structure with diagrams. Explanation: charm-architecture.md includes discussion of design choices (sidecar pattern, holistic charm approach, Rockcraft for OCI images) and builds understanding of how Penpot's architecture works within the Juju ecosystem."
+              "state": "insufficient_data",
+              "value": null,
+              "reason": "AI documentation assessment is unavailable."
             }
           },
           "composition": null
@@ -17990,11 +17990,11 @@
           "composition": null
         },
         "security_ssdlc": {
-          "medal": "gold",
+          "medal": "unrated",
           "target": "gold",
           "applicability": "scored",
-          "meets_target": true,
-          "result": "gold",
+          "meets_target": false,
+          "result": "below_minimum",
           "metrics": {
             "renovate_enabled": {
               "state": "measured",
@@ -18002,11 +18002,11 @@
             },
             "branch_protection_required_checks": {
               "state": "measured",
-              "value": true
+              "value": false
             },
             "signed_commits_required": {
               "state": "measured",
-              "value": true
+              "value": false
             }
           },
           "composition": null
